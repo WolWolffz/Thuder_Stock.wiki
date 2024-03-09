@@ -24,7 +24,7 @@ Acredite no poder da visualização de dados. Com nossa ferramenta de criação 
 
 Simplificamos o processo de registro e deleção de produtos para que você possa dedicar mais tempo ao que realmente importa: fazer o seu negócio crescer. Com apenas alguns cliques, adicione novos itens ao seu inventário ou remova os que não estão mais em circulação. É rápido, é fácil, é Thunder Stock.
 
-## ✨ Conclusão: ✨
+## ✨ Comprometimento: ✨
 
 Estamos comprometidos em oferecer a você uma solução de gerenciamento de estoque que não apenas atende, mas excede suas expectativas. Com Thunder Stock, você não está apenas investindo em um sistema, está investindo no sucesso duradouro do seu negócio de vestuário. Junte-se a nós e experimente a diferença hoje mesmo. O futuro do seu estoque começa agora.
 
