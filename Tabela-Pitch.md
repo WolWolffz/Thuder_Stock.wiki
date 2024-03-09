@@ -7,7 +7,7 @@
 Uma tabela pitch é uma apresentação concisa que resume os principais pontos de um projeto ou ideia. No contexto de gerenciamento de estoque, uma tabela pitch pode destacar os benefícios do sistema proposto, como otimização de estoque, redução de custos e melhorias na eficiência operacional. Isso pode ajudar a comunicar de forma clara e persuasiva a proposta do projeto aos stakeholders e obter seu apoio.
 
 
-<br> <br> <br>
+<br>
 
 ## 📑 Tabela 📑
 
