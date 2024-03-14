@@ -7,21 +7,21 @@ O objetivo principal do projeto Thunder Stock é desenvolver um sistema de geren
 
 Objetivos Específicos:
 
-Controle de Entrada e Saída: Implementar funcionalidades robustas para registrar todas as movimentações de produtos, desde a entrada no estoque até a venda ao cliente final.
+🔍 Controle de Entrada e Saída: Implementar funcionalidades robustas para registrar todas as movimentações de produtos, desde a entrada no estoque até a venda ao cliente final.
 
-Geração de Relatórios de Estoque: Desenvolver um sistema capaz de produzir relatórios detalhados sobre o estado atual do estoque, incluindo informações como níveis de estoque, produtos mais vendidos e tendências de demanda.
+📊 Geração de Relatórios de Estoque: Desenvolver um sistema capaz de produzir relatórios detalhados sobre o estado atual do estoque, incluindo informações como níveis de estoque, produtos mais vendidos e tendências de demanda.
 
-Criação de Gráficos de Desempenho: Integrar ferramentas de visualização de dados para transformar informações complexas em gráficos e métricas compreensíveis, auxiliando os gestores na análise do desempenho do estoque e na tomada de decisões estratégicas.
+📈 Criação de Gráficos de Desempenho: Integrar ferramentas de visualização de dados para transformar informações complexas em gráficos e métricas compreensíveis, auxiliando os gestores na análise do desempenho do estoque e na tomada de decisões estratégicas.
 
-Registro e Remoção de Produtos do Sistema: Facilitar o processo de registro de novos produtos no sistema, bem como a remoção de itens obsoletos ou indisponíveis, garantindo a atualização contínua e precisa do banco de dados de estoque.
+📝 Registro e Remoção de Produtos do Sistema: Facilitar o processo de registro de novos produtos no sistema, bem como a remoção de itens obsoletos ou indisponíveis, garantindo a atualização contínua e precisa do banco de dados de estoque.
 
 Benefícios Esperados:
 
-Aumento da Eficiência Operacional: Ao automatizar processos manuais de controle de estoque, espera-se uma redução significativa de erros e tempo gasto em tarefas administrativas, permitindo que a equipe se concentre em atividades mais estratégicas.
+🚀 Aumento da Eficiência Operacional: Ao automatizar processos manuais de controle de estoque, espera-se uma redução significativa de erros e tempo gasto em tarefas administrativas, permitindo que a equipe se concentre em atividades mais estratégicas.
 
-Melhoria da Tomada de Decisão: Com acesso a relatórios detalhados e gráficos visuais, os gestores terão uma visão clara e objetiva do desempenho do estoque, facilitando a identificação de oportunidades de otimização e maximização de lucros.
+📊 Melhoria da Tomada de Decisão: Com acesso a relatórios detalhados e gráficos visuais, os gestores terão uma visão clara e objetiva do desempenho do estoque, facilitando a identificação de oportunidades de otimização e maximização de lucros.
 
-Aprimoramento da Experiência do Cliente: Ao garantir a disponibilidade de produtos em estoque e agilizar o processo de atendimento, espera-se proporcionar uma experiência de compra mais satisfatória para os clientes, aumentando sua fidelidade e satisfação.
+🛍️ Aprimoramento da Experiência do Cliente: Ao garantir a disponibilidade de produtos em estoque e agilizar o processo de atendimento, espera-se proporcionar uma experiência de compra mais satisfatória para os clientes, aumentando sua fidelidade e satisfação.
 
 Em suma, o objetivo final do projeto Thunder Stock é desenvolver uma solução de gerenciamento de estoque completa e eficaz, que ajude as empresas do setor de vestuário a alcançar um nível superior de controle, organização e sucesso empresarial.
 
