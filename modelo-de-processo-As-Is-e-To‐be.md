@@ -20,7 +20,7 @@ Assim como no As-Is , o modelo To-be foi pensado cuidadosamente para nossa aplic
 
 <br>
 
-###  To-be Estoque 📦
+### 📦 To-be Estoque 📦
 
 <br>
 
@@ -28,7 +28,7 @@ Assim como no As-Is , o modelo To-be foi pensado cuidadosamente para nossa aplic
 <img src="https://github.com/WolWolffz/Thuder_Stock/blob/main/Modelos%20de%20Processos%20As-Is%20e%20To-Be/ModeloToBe-estoque.png?raw=true" alt="logo"/>
 </div> <br>
 
-###  To-be pagamento 💳
+### 💳 To-be pagamento 💳
 <br>
 
 
@@ -36,7 +36,7 @@ Assim como no As-Is , o modelo To-be foi pensado cuidadosamente para nossa aplic
 <img src="https://github.com/WolWolffz/Thuder_Stock/blob/main/Modelos%20de%20Processos%20As-Is%20e%20To-Be/ModeloToBe-pagamento.png?raw=true" alt="logo"/>
 </div> <br>
 
-###  To-be pedido 🛒
+### 🛒 To-be pedido 🛒
 <br>
 
 <div style="text-align:center;">
