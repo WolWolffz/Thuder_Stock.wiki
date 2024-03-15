@@ -25,77 +25,77 @@
 
 ## Especificações de UC's
 
-### UC 01 - Notificar Logista
+### UC 01 - Notificar Lojista
 | | Caso de Uso |
 | ------------- | ------------- |
-| Identificador | Notifica logista |
-| Atores | Cliente |
-| Sumário | O cliente pode, através do sistema, realizar um cadastro para usufruir de suas funções. |
+| Identificador | Notifica lojista |
+| Atores | Lojista |
+| Sumário | Sistema Notifica lojista sobre uma nova venda |
 | Complexidade | Baixa |
-| Pré-condição | Sistema deve conter página de cadastro com campos de identificação. |
-| Pós-condição | A conta deve ser capaz de realizar propostas de trabalho, chamados e pagamentos. |
+| Pré-condição | Cliente deve concluir o pedido |
+| Pós-condição | não há |
 | Ponto de inclusão | Não Há |
 | Ponto de extensão | Não Há |
 
 | ATOR | SISTEMA |
 | -------------- | ----------- |
-| 1 - b | 2 -  |
-| 3 - | 4 - |
-| 5 -  | 6 -  |
+|  | 1 - sistema envia notificação de novo pedido ao lojista |
+| 2 - lojista pode consultar o pedido | |
+
 
 ### UC 02 - Gerar Métricas
 | | Caso de Uso |
 | ------------- | ------------- |
-| Identificador | Notifica logista |
-| Atores | Cliente |
-| Sumário | O cliente pode, através do sistema, realizar um cadastro para usufruir de suas funções. |
+| Identificador | gerar métricas |
+| Atores | lojista |
+| Sumário | Geração de relatórios e métricas realizados para o sistema |
 | Complexidade | Baixa |
-| Pré-condição | Sistema deve conter página de cadastro com campos de identificação. |
-| Pós-condição | A conta deve ser capaz de realizar propostas de trabalho, chamados e pagamentos. |
+| Pré-condição | Lojista deve enviar as informações da loja para o sistema |
+| Pós-condição | sistema devolver o relatório em formado de documento |
 | Ponto de inclusão | Não Há |
 | Ponto de extensão | Não Há |
 
 | ATOR | SISTEMA |
 | -------------- | ----------- |
-| 1 -  | 2 -  |
-| 3 - | 4 - |
-| 5 -  | 6 -  |
+| 1 - Lojista atualiza os dados da loja(vendas, datas, planilhas) | 2 - Sistema recebe essas informações |
+|   | 3 - sistema separa os dados |
+| 4 - lojista solicita o relatório | 5 - sistema entrega o documento no padrão especificado |
 
 ### UC 03 - Atualizar Estoque
 | | Caso de Uso |
 | ------------- | ------------- |
-| Identificador | Notifica logista |
-| Atores | Cliente |
-| Sumário | O cliente pode, através do sistema, realizar um cadastro para usufruir de suas funções. |
+| Identificador | atualiza estoque |
+| Atores | Lojista |
+| Sumário | Sistema irá atualizar o estoque de acordo com as novas mudanças |
 | Complexidade | Baixa |
-| Pré-condição | Sistema deve conter página de cadastro com campos de identificação. |
-| Pós-condição | A conta deve ser capaz de realizar propostas de trabalho, chamados e pagamentos. |
+| Pré-condição |  |
+| Pós-condição |  |
 | Ponto de inclusão | Não Há |
 | Ponto de extensão | Não Há |
 
 | ATOR | SISTEMA |
 | -------------- | ----------- |
-| 1 -  | 2 -  |
-| 3 - | 4 - |
-| 5 -  | 6 -  |
+| 1 - Lojista informa as novas mudanças ao sistema | 2 - Sistema recebe os dados passados  |
+| 3 - Lojista solicita a atualização do estoque| 4 - Sistema separa as informações e faz a atualização |
+|   | 5 - Sistema notifica o status da atualização |
 
 ### UC 04 - Cadastrar Produto
 | | Caso de Uso |
 | ------------- | ------------- |
-| Identificador | Notifica logista |
-| Atores | Cliente |
-| Sumário | O cliente pode, através do sistema, realizar um cadastro para usufruir de suas funções. |
+| Identificador | Cadastra Produto |
+| Atores | Lojista |
+| Sumário | O sistema deve cadastrar o novo produto em sua base de dados |
 | Complexidade | Baixa |
-| Pré-condição | Sistema deve conter página de cadastro com campos de identificação. |
-| Pós-condição | A conta deve ser capaz de realizar propostas de trabalho, chamados e pagamentos. |
+| Pré-condição | |
+| Pós-condição | |
 | Ponto de inclusão | Não Há |
 | Ponto de extensão | Não Há |
 
 | ATOR | SISTEMA |
 | -------------- | ----------- |
-| 1 -  | 2 -  |
-| 3 - | 4 - |
-| 5 -  | 6 -  |
+| 1 - Lojista solicita a criação de um novo produto | 2 - Sistema pede as informações necessárias para o cadastro |
+| 3 - Lojista informa os dados solicitados | 4 - sistema Armazena os dados Solicitados |
+|   | 5 -  Sistema notifica o status da atualização  |
 
 ### UC 05 - Gerar Pedido de pagamento
 | | Caso de Uso |
