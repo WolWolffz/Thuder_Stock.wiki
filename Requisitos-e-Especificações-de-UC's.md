@@ -42,3 +42,129 @@
 | 1 -  | 2 -  |
 | 3 - | 4 - |
 | 5 -  | 6 -  |
+
+### UC 01 - Cadastrar ContaCliente
+| | Caso de Uso |
+| ------------- | ------------- |
+| Identificador | Notifica logista |
+| Atores | Cliente |
+| Sumário | O cliente pode, através do sistema, realizar um cadastro para usufruir de suas funções. |
+| Complexidade | Baixa |
+| Pré-condição | Sistema deve conter página de cadastro com campos de identificação. |
+| Pós-condição | A conta deve ser capaz de realizar propostas de trabalho, chamados e pagamentos. |
+| Ponto de inclusão | Não Há |
+| Ponto de extensão | Não Há |
+
+| ATOR | SISTEMA |
+| -------------- | ----------- |
+| 1 -  | 2 -  |
+| 3 - | 4 - |
+| 5 -  | 6 -  |
+
+### UC 01 - Cadastrar ContaCliente
+| | Caso de Uso |
+| ------------- | ------------- |
+| Identificador | Notifica logista |
+| Atores | Cliente |
+| Sumário | O cliente pode, através do sistema, realizar um cadastro para usufruir de suas funções. |
+| Complexidade | Baixa |
+| Pré-condição | Sistema deve conter página de cadastro com campos de identificação. |
+| Pós-condição | A conta deve ser capaz de realizar propostas de trabalho, chamados e pagamentos. |
+| Ponto de inclusão | Não Há |
+| Ponto de extensão | Não Há |
+
+| ATOR | SISTEMA |
+| -------------- | ----------- |
+| 1 -  | 2 -  |
+| 3 - | 4 - |
+| 5 -  | 6 -  |
+
+### UC 01 - Cadastrar ContaCliente
+| | Caso de Uso |
+| ------------- | ------------- |
+| Identificador | Notifica logista |
+| Atores | Cliente |
+| Sumário | O cliente pode, através do sistema, realizar um cadastro para usufruir de suas funções. |
+| Complexidade | Baixa |
+| Pré-condição | Sistema deve conter página de cadastro com campos de identificação. |
+| Pós-condição | A conta deve ser capaz de realizar propostas de trabalho, chamados e pagamentos. |
+| Ponto de inclusão | Não Há |
+| Ponto de extensão | Não Há |
+
+| ATOR | SISTEMA |
+| -------------- | ----------- |
+| 1 -  | 2 -  |
+| 3 - | 4 - |
+| 5 -  | 6 -  |
+
+### UC 01 - Cadastrar ContaCliente
+| | Caso de Uso |
+| ------------- | ------------- |
+| Identificador | Notifica logista |
+| Atores | Cliente |
+| Sumário | O cliente pode, através do sistema, realizar um cadastro para usufruir de suas funções. |
+| Complexidade | Baixa |
+| Pré-condição | Sistema deve conter página de cadastro com campos de identificação. |
+| Pós-condição | A conta deve ser capaz de realizar propostas de trabalho, chamados e pagamentos. |
+| Ponto de inclusão | Não Há |
+| Ponto de extensão | Não Há |
+
+| ATOR | SISTEMA |
+| -------------- | ----------- |
+| 1 -  | 2 -  |
+| 3 - | 4 - |
+| 5 -  | 6 -  |
+
+### UC 01 - Cadastrar ContaCliente
+| | Caso de Uso |
+| ------------- | ------------- |
+| Identificador | Notifica logista |
+| Atores | Cliente |
+| Sumário | O cliente pode, através do sistema, realizar um cadastro para usufruir de suas funções. |
+| Complexidade | Baixa |
+| Pré-condição | Sistema deve conter página de cadastro com campos de identificação. |
+| Pós-condição | A conta deve ser capaz de realizar propostas de trabalho, chamados e pagamentos. |
+| Ponto de inclusão | Não Há |
+| Ponto de extensão | Não Há |
+
+| ATOR | SISTEMA |
+| -------------- | ----------- |
+| 1 -  | 2 -  |
+| 3 - | 4 - |
+| 5 -  | 6 -  |
+
+### UC 01 - Cadastrar ContaCliente
+| | Caso de Uso |
+| ------------- | ------------- |
+| Identificador | Notifica logista |
+| Atores | Cliente |
+| Sumário | O cliente pode, através do sistema, realizar um cadastro para usufruir de suas funções. |
+| Complexidade | Baixa |
+| Pré-condição | Sistema deve conter página de cadastro com campos de identificação. |
+| Pós-condição | A conta deve ser capaz de realizar propostas de trabalho, chamados e pagamentos. |
+| Ponto de inclusão | Não Há |
+| Ponto de extensão | Não Há |
+
+| ATOR | SISTEMA |
+| -------------- | ----------- |
+| 1 -  | 2 -  |
+| 3 - | 4 - |
+| 5 -  | 6 -  |
+
+### UC 01 - Cadastrar ContaCliente
+| | Caso de Uso |
+| ------------- | ------------- |
+| Identificador | Notifica logista |
+| Atores | Cliente |
+| Sumário | O cliente pode, através do sistema, realizar um cadastro para usufruir de suas funções. |
+| Complexidade | Baixa |
+| Pré-condição | Sistema deve conter página de cadastro com campos de identificação. |
+| Pós-condição | A conta deve ser capaz de realizar propostas de trabalho, chamados e pagamentos. |
+| Ponto de inclusão | Não Há |
+| Ponto de extensão | Não Há |
+
+| ATOR | SISTEMA |
+| -------------- | ----------- |
+| 1 -  | 2 -  |
+| 3 - | 4 - |
+| 5 -  | 6 -  |
