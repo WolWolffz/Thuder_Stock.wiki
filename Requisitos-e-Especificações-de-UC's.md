@@ -131,7 +131,6 @@
 | -------------- | ----------- |
 | 1 - Ator realiza pagamento | 2 - Sistema recebe confirmação do pagamento da aplicação bancária |
 | | 3 - Sistema registra movimentação no caixa |
-| | |
 
 ### UC 07 - Gerar Pedido e Ordem de Pagamento
 | | Caso de Uso |
