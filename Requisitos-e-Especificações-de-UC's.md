@@ -25,7 +25,7 @@
 
 ## Especificações de UC's
 
-### UCO 01 - Cadastrar ContaCliente
+### UC 01 - Cadastrar ContaCliente
 | | Caso de Uso |
 | ------------- | ------------- |
 | Identificador | Notifica logista |
@@ -39,6 +39,6 @@
 
 | ATOR | SISTEMA |
 | -------------- | ----------- |
-| 1 - Ator clica em realizar cadastro | 2 - Sistema apresenta ao ator opção para realizar um cadastro. |
-| 3 - Ator informa os dados necessários no formulário apresentado e confirma.| 4 - Sistema analisa validade dos dados, criando a conta e mandando confirmação de e-mail para o ator|
-| 5 - Ator confirma o e-mail. | 6 - Sistema libera funções de contratação para o usuário. |
+| 1 -  | 2 -  |
+| 3 - | 4 - |
+| 5 -  | 6 -  |
