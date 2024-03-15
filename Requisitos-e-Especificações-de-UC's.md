@@ -103,35 +103,35 @@
 | Identificador | Gerar Pedido de pagamento |
 | Atores | Cliente |
 | Sumário | O sistema gera o pedido de pagamento vinculado ao banco e pedido |
-| Complexidade | Baixa |
+| Complexidade | Média |
 | Pré-condição | Deve existir um pré-pedido aguardando pagamento. |
 | Pós-condição | |
-| Ponto de inclusão | UC07 |
+| Ponto de inclusão | UC07, UC06 |
 | Ponto de extensão | Não Há |
 
 | ATOR | SISTEMA |
 | -------------- | ----------- |
-| 1 -  | 2 -  |
-| 3 - | 4 - |
-| 5 -  | 6 -  |
+| | 1 - Utiliza API bancária para criar ordem de pagamento |
+| | 2 - Disponibiliza ordem de pagamento para ator |
+| 3 - Realiza pagamento da ordem pela aplicação bancária | |
 
 ### UC 06 - Registrar Pagamento no Caixa
 | | Caso de Uso |
 | ------------- | ------------- |
-| Identificador | Registrar  |
+| Identificador | Registrar Pagamento no Caixa |
 | Atores | Cliente |
-| Sumário | O cliente pode, através do sistema, realizar um cadastro para usufruir de suas funções. |
+| Sumário | Após cada pagamento, o sistema registrará o pagamento internamente. |
 | Complexidade | Baixa |
-| Pré-condição | Sistema deve conter página de cadastro com campos de identificação. |
-| Pós-condição | A conta deve ser capaz de realizar propostas de trabalho, chamados e pagamentos. |
-| Ponto de inclusão | Não Há |
+| Pré-condição | Pagamento de um pedido deve ser realizado. |
+| Pós-condição | |
+| Ponto de inclusão | UC05 |
 | Ponto de extensão | Não Há |
 
 | ATOR | SISTEMA |
 | -------------- | ----------- |
-| 1 -  | 2 -  |
-| 3 - | 4 - |
-| 5 -  | 6 -  |
+| 1 - Ator realiza pagamento | 2 - Sistema recebe confirmação do pagamento da aplicação bancária |
+| | 3 - Sistema registra movimentação no caixa |
+| | |
 
 ### UC 07 - Gerar Pedido e Ordem de Pagamento
 | | Caso de Uso |
