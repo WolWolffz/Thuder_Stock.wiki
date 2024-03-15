@@ -25,7 +25,7 @@
 
 ## Especificações de UC's
 
-### UC 01 - Cadastrar ContaCliente
+### UC 01 - Notificar Logista
 | | Caso de Uso |
 | ------------- | ------------- |
 | Identificador | Notifica logista |
@@ -43,7 +43,7 @@
 | 3 - | 4 - |
 | 5 -  | 6 -  |
 
-### UC 01 - Cadastrar ContaCliente
+### UC 02 - Gerar Métricas
 | | Caso de Uso |
 | ------------- | ------------- |
 | Identificador | Notifica logista |
@@ -61,7 +61,7 @@
 | 3 - | 4 - |
 | 5 -  | 6 -  |
 
-### UC 01 - Cadastrar ContaCliente
+### UC 03 - Atualizar Estoque
 | | Caso de Uso |
 | ------------- | ------------- |
 | Identificador | Notifica logista |
@@ -79,7 +79,7 @@
 | 3 - | 4 - |
 | 5 -  | 6 -  |
 
-### UC 01 - Cadastrar ContaCliente
+### UC 04 - Cadastrar Produto
 | | Caso de Uso |
 | ------------- | ------------- |
 | Identificador | Notifica logista |
@@ -97,7 +97,7 @@
 | 3 - | 4 - |
 | 5 -  | 6 -  |
 
-### UC 01 - Cadastrar ContaCliente
+### UC 05 - Gerar Pagamento
 | | Caso de Uso |
 | ------------- | ------------- |
 | Identificador | Notifica logista |
@@ -115,7 +115,7 @@
 | 3 - | 4 - |
 | 5 -  | 6 -  |
 
-### UC 01 - Cadastrar ContaCliente
+### UC 06 - Registrar Pagamento
 | | Caso de Uso |
 | ------------- | ------------- |
 | Identificador | Notifica logista |
@@ -133,7 +133,7 @@
 | 3 - | 4 - |
 | 5 -  | 6 -  |
 
-### UC 01 - Cadastrar ContaCliente
+### UC 07 - Gerar Pedido
 | | Caso de Uso |
 | ------------- | ------------- |
 | Identificador | Notifica logista |
@@ -151,7 +151,25 @@
 | 3 - | 4 - |
 | 5 -  | 6 -  |
 
-### UC 01 - Cadastrar ContaCliente
+### UC 08 - Gerar Pedido
+| | Caso de Uso |
+| ------------- | ------------- |
+| Identificador | Notifica logista |
+| Atores | Cliente |
+| Sumário | O cliente pode, através do sistema, realizar um cadastro para usufruir de suas funções. |
+| Complexidade | Baixa |
+| Pré-condição | Sistema deve conter página de cadastro com campos de identificação. |
+| Pós-condição | A conta deve ser capaz de realizar propostas de trabalho, chamados e pagamentos. |
+| Ponto de inclusão | Não Há |
+| Ponto de extensão | Não Há |
+
+| ATOR | SISTEMA |
+| -------------- | ----------- |
+| 1 -  | 2 -  |
+| 3 - | 4 - |
+| 5 -  | 6 -  |
+
+### UC 09 - Emitir NF
 | | Caso de Uso |
 | ------------- | ------------- |
 | Identificador | Notifica logista |
