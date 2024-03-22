@@ -25,7 +25,7 @@
 
 ## Especificações de UC's
 
-### UC 01 - Notificar Lojista
+### UC 001 - Notificar Lojista
 | | Caso de Uso |
 | ------------- | ------------- |
 | Identificador | Notifica lojista |
@@ -43,7 +43,7 @@
 | 2 - lojista pode consultar o pedido | |
 
 
-### UC 02 - Gerar Métricas
+### UC 002 - Gerar Métricas
 | | Caso de Uso |
 | ------------- | ------------- |
 | Identificador | gerar métricas |
@@ -61,7 +61,7 @@
 |   | 3 - sistema separa os dados |
 | 4 - lojista solicita o relatório | 5 - sistema entrega o documento no padrão especificado |
 
-### UC 03 - Atualizar Estoque
+### UC 003 - Atualizar Estoque
 | | Caso de Uso |
 | ------------- | ------------- |
 | Identificador | atualiza estoque |
@@ -79,7 +79,7 @@
 | 3 - Lojista solicita a atualização do estoque| 4 - Sistema separa as informações e faz a atualização |
 |   | 5 - Sistema notifica o status da atualização |
 
-### UC 04 - Cadastrar Produto
+### UC 004 - Cadastrar Produto
 | | Caso de Uso |
 | ------------- | ------------- |
 | Identificador | Cadastra Produto |
@@ -88,7 +88,7 @@
 | Complexidade | Baixa |
 | Pré-condição | |
 | Pós-condição | |
-| Ponto de inclusão | Não Há |
+| Ponto de inclusão | UC003 |
 | Ponto de extensão | Não Há |
 
 | ATOR | SISTEMA |
@@ -97,7 +97,7 @@
 | 3 - Lojista informa os dados solicitados | 4 - sistema Armazena os dados Solicitados |
 |   | 5 -  Sistema notifica o status da atualização  |
 
-### UC 05 - Gerar Pedido de pagamento
+### UC 005 - Gerar Pedido de pagamento
 | | Caso de Uso |
 | ------------- | ------------- |
 | Identificador | Gerar Pedido de pagamento |
@@ -106,7 +106,7 @@
 | Complexidade | Média |
 | Pré-condição | Deve existir um pré-pedido aguardando pagamento. |
 | Pós-condição | |
-| Ponto de inclusão | UC07, UC06 |
+| Ponto de inclusão | UC006 |
 | Ponto de extensão | Não Há |
 
 | ATOR | SISTEMA |
@@ -115,7 +115,7 @@
 | | 2 - Disponibiliza ordem de pagamento para ator |
 | 3 - Realiza pagamento da ordem pela aplicação bancária | |
 
-### UC 06 - Registrar Pagamento no Caixa
+### UC 006 - Registrar Pagamento no Caixa
 | | Caso de Uso |
 | ------------- | ------------- |
 | Identificador | Registrar Pagamento no Caixa |
@@ -124,7 +124,7 @@
 | Complexidade | Baixa |
 | Pré-condição | Pagamento de um pedido deve ser realizado. |
 | Pós-condição | |
-| Ponto de inclusão | UC05 |
+| Ponto de inclusão | UC005 |
 | Ponto de extensão | Não Há |
 
 | ATOR | SISTEMA |
@@ -132,16 +132,16 @@
 | 1 - Ator realiza pagamento | 2 - Sistema recebe confirmação do pagamento da aplicação bancária |
 | | 3 - Sistema registra movimentação no caixa |
 
-### UC 07 - Gerar Pedido e Ordem de Pagamento
+### UC 007 - Gerar Pedido e Ordem de Pagamento
 | | Caso de Uso |
 | ------------- | ------------- |
 | Identificador | Gerar Pedido e Ordem de Pagamento |
-| Atores | Cliente |
+| Atores | Cliente,  |
 | Sumário | O cliente pode, através do sistema, realizar a compra de um produto. |
 | Complexidade | Média |
 | Pré-condição | Sistema deve receber solicitação de produto pré-cadastrado. |
 | Pós-condição | Sistema deve enviar ordem de pagamento (método) para o ator. |
-| Ponto de inclusão | UC05 |
+| Ponto de inclusão | UC007, UC001 |
 | Ponto de extensão | Não Há |
 
 | ATOR | SISTEMA |
@@ -150,7 +150,7 @@
 | | 3 - Registra um pré-pedido (intenção) |
 | | 4 - Envia para o ator a solicitação de pagamento |
 
-### UC 08 - Gerar Pedido para Fornecedor
+### UC 008 - Gerar Pedido para Fornecedor
 | | Caso de Uso |
 | ------------- | ------------- |
 | Identificador | Gerar Pedido para Fornecedor |
@@ -168,7 +168,7 @@
 | 3 - O ator inicializa a manufatura do processo | 2 - O sistema realiza o envio de um pedido para o fornecedor |
 
 
-### UC 09 - Emitir NF
+### UC 009 - Emitir NF
 | | Caso de Uso |
 | ------------- | ------------- |
 | Identificador | Emitir Nota Fiscal |
@@ -177,7 +177,7 @@
 | Complexidade | Baixa |
 | Pré-condição | Pedido deve ter sido realizado e pagamento confirmado. |
 | Pós-condição | A Nota Fiscal deverá ser enviada para o lojista e cliente. |
-| Ponto de inclusão | Não Há |
+| Ponto de inclusão | UC006 |
 | Ponto de extensão | Não Há |
 
 | ATOR | SISTEMA |
