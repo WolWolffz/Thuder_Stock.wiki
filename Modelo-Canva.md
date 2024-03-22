@@ -1,5 +1,5 @@
 <div style="allign:center;">
-<img src="https://github.com/WolWolffz/Thuder_Stock/blob/main/Banners/banner%20tabelaPitch.png?raw=true" alt="logo"/>
+<img src="https://github.com/WolWolffz/Thuder_Stock/blob/main/Banners/banner%20modeloCanva.png?raw=true" alt="logo"/>
 </div> <br>
 
 ## 📊💡 Modelo Canva: Maximizando seu Controle de Estoque 📈✨
