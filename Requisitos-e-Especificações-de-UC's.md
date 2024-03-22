@@ -1,3 +1,7 @@
+<div style="allign:center;">
+<img src="https://github.com/WolWolffz/Thuder_Stock/blob/main/Banners/banner%20casodeusoRequisitos.png?raw=true" alt="logo"/>
+</div> <br>
+
 ## Requisitos Não-funcionais
 - Ser capaz de gerar relatórios com base em períodos
 - Ser modular (apenas funções escolhidas pelo usuários são utilizadas/disponibilizadas)
