@@ -33,7 +33,7 @@ Assim como no As-Is , o modelo To-be foi pensado cuidadosamente para nossa aplic
 <img src="https://github.com/WolWolffz/Thuder_Stock/blob/main/Modelos%20de%20Processos%20As-Is%20e%20To-Be/ModeloToBe-estoque.png?raw=true" alt="logo"/>
 </div> <br>
 
-nesse modelo tobe o gerenciador de arquivos vai facilitar a conversa entre o cliente e o lojista, facilitando as notificações, geração de métricas e atualização do estoque
+nesse modelo to-be o gerenciador de arquivos vai facilitar a conversa entre o cliente e o lojista, facilitando as notificações, geração de métricas e atualização do estoque
 
 ### 💳 To-be pagamento 💳
 <br>
