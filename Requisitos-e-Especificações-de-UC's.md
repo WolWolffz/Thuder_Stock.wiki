@@ -6,6 +6,9 @@
 - Ser escalável e expansível do ponto de vista do cliente utilizador do sistema (lojista)
 - Ser capaz de analisar variabilidades de fluxo para tomada de ações (indicadores)
 
+## Diagrama de Casos de Uso
+![Diagrama de Casos de Uso](https://github.com/WolWolffz/Thuder_Stock/blob/5801796988b6648c3478a8087b0403e731815267/diagrama_caso_de_uso.drawio.png)
+
 ## Lista de Casos de Uso
 
 ### Estoque
