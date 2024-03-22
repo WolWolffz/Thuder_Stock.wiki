@@ -13,6 +13,11 @@ Com isso em mente chegamos no modelo abaixo:
 <img src="https://github.com/WolWolffz/Thuder_Stock/blob/main/Modelos%20de%20Processos%20As-Is%20e%20To-Be/ModeloAs-Is.drawio.png?raw=true" alt="logo"/>
 </div> <br>
 
+Esse modelo mostra o modo como o cliente realiza um pedido e recebe ele, bem como a organização do lojista e do fornecedor.
+O cliente realiza o pedido e aguarda o lojista. Enquanto isso o lojista consulta seu estoque para ver se ele tem a peça e passa o valor com o fornecedor  para informar um pagamento para o cliente.
+Assim que o cliente paga, o lojista solicita a manufatura e após a chegada do material ele analisa o produto para enviar pro cliente, finalizando a parte de entrega atualizando o caixa e o estoque.
+O cliente então recebe o produto e confirma com o lojista com um feedback
+
 ## 📐 Modelo de processo To-be 📐
 
 O modelo "To-Be" descreve o estado futuro ou desejado de um processo, sistema ou operação, após a implementação de melhorias ou alterações planejadas. Ele representa a visão idealizada de como as coisas deveriam ser realizadas, incorporando mudanças para otimizar a eficiência, a produtividade e a qualidade. O modelo "To-Be" é desenvolvido com base em análises e revisões do modelo "As Is", identificando áreas de oportunidade e definindo objetivos claros para alcançar um processo aprimorado. Ele serve como um guia para orientar a implementação de mudanças e garantir que os objetivos de melhoria sejam alcançados.
@@ -28,6 +33,8 @@ Assim como no As-Is , o modelo To-be foi pensado cuidadosamente para nossa aplic
 <img src="https://github.com/WolWolffz/Thuder_Stock/blob/main/Modelos%20de%20Processos%20As-Is%20e%20To-Be/ModeloToBe-estoque.png?raw=true" alt="logo"/>
 </div> <br>
 
+nesse modelo tobe o gerenciador de arquivos vai facilitar a conversa entre o cliente e o lojista, facilitando as notificações, geração de métricas e atualização do estoque
+
 ### 💳 To-be pagamento 💳
 <br>
 
@@ -36,10 +43,14 @@ Assim como no As-Is , o modelo To-be foi pensado cuidadosamente para nossa aplic
 <img src="https://github.com/WolWolffz/Thuder_Stock/blob/main/Modelos%20de%20Processos%20As-Is%20e%20To-Be/ModeloToBe-pagamento.png?raw=true" alt="logo"/>
 </div> <br>
 
+no caso do pagamento o sistema vai auxiliar na emissão do pagamento e registros do controle de caixa, bem como o recebimento do pagamento do produto proveniente do cliente
+
 ### 🛒 To-be pedido 🛒
 <br>
 
 <div style="text-align:center;">
 <img src="https://github.com/WolWolffz/Thuder_Stock/blob/main/Modelos%20de%20Processos%20As-Is%20e%20To-Be/ModeloToBe-pedido.png?raw=true" alt="logo"/>
 </div> <br>
+
+Assim como nos outros 2, a parte do sistema auxilia na troca de mensagens entre as partes, geração de ordem, emissão de nota fiscal passando por todas as fases 
 
