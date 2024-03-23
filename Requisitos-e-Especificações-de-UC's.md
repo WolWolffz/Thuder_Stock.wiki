@@ -11,45 +11,26 @@
 - Ser capaz de analisar variabilidades de fluxo para tomada de ações (indicadores)
 
 ## Diagrama de Casos de Uso
-![Diagrama de Casos de Uso](https://github.com/WolWolffz/Thuder_Stock/blob/90ff46243bcf31ca5fb075a05d57f9ef734a506a/caso%20de%20uso/diagrama_caso_de_uso.png)
+![Diagrama de Casos de Uso](https://github.com/WolWolffz/Thuder_Stock/blob/9e85196f2fc679c525098795a25ff6cfa7faca9a/Diagrama%20UC/diagrama_caso_de_uso.png)
 
 ## Lista de Casos de Uso
 
 ### Estoque
-* uc001 - Conclui pedido
-* uc002 - gera métricas
-* uc003 - atualiza estoque
-* uc004 - cadastra produto
+* uc001 - gera métricas
+* uc002 - atualiza estoque
+* uc003 - cadastra produto
 
 ### Pagamento
-* uc005 - realiza pagamento
-* uc006 - recebe pagamento
+* uc004 - realiza pagamento
+* uc005 - recebe pagamento
 
 ### Pedido
-* uc007 - realiza pedido
-* uc008 - confirma recebimento
+* uc006 - realiza pedido
+* uc007 - confirma recebimento
 
 ## Especificações de UC's
 
-### UC 001 - Conclui Pedido
-| | Caso de Uso |
-| ------------- | ------------- |
-| Identificador | |
-| Atores |  |
-| Sumário |  |
-| Complexidade |  |
-| Pré-condição |  |
-| Pós-condição |  |
-| Ponto de inclusão |  |
-| Ponto de extensão |  |
-
-| ATOR | SISTEMA |
-| -------------- | ----------- |
-|  | |
-|  | |
-
-
-### UC 002 - Gerar Métricas
+### UC 001 - Gerar Métricas
 | | Caso de Uso |
 | ------------- | ------------- |
 | Identificador | gerar métricas |
@@ -67,7 +48,7 @@
 |   | 3 - sistema separa os dados |
 | 4 - lojista solicita o relatório | 5 - sistema entrega o documento no padrão especificado |
 
-### UC 003 - Atualizar Estoque
+### UC 002 - Atualizar Estoque
 | | Caso de Uso |
 | ------------- | ------------- |
 | Identificador | atualiza estoque |
@@ -85,7 +66,7 @@
 | 3 - Lojista solicita a atualização do estoque| 4 - Sistema separa as informações e faz a atualização |
 |   | 5 - Sistema notifica o status da atualização |
 
-### UC 004 - Cadastrar Produto
+### UC 003 - Cadastrar Produto
 | | Caso de Uso |
 | ------------- | ------------- |
 | Identificador | Cadastra Produto |
@@ -103,7 +84,7 @@
 | 3 - Lojista informa os dados solicitados | 4 - sistema Armazena os dados Solicitados |
 |   | 5 -  Sistema notifica o status da atualização  |
 
-### UC 005 - Realiza Pagamento
+### UC 004 - Realiza Pagamento
 | | Caso de Uso |
 | ------------- | ------------- |
 | Identificador | |
@@ -120,7 +101,7 @@
 |  | |
 |  | |
 
-### UC 006 - Recebe Pagamento
+### UC 005 - Recebe Pagamento
 | | Caso de Uso |
 | ------------- | ------------- |
 | Identificador | |
@@ -137,7 +118,7 @@
 |  | |
 |  | |
 
-### UC 007 - Realiza Pedido
+### UC 006 - Realiza Pedido
 | | Caso de Uso |
 | ------------- | ------------- |
 | Identificador | |
@@ -154,7 +135,7 @@
 |  | |
 |  | |
 
-### UC 008 - Confirma Recebimento
+### UC 007 - Confirma Recebimento
 | | Caso de Uso |
 | ------------- | ------------- |
 | Identificador | |
