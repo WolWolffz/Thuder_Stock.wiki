@@ -16,19 +16,18 @@
 ## Lista de Casos de Uso
 
 ### Estoque
-* uc001 - Notifica Logista
-* uc002 - gera metricas
+* uc001 - Conclui pedido
+* uc002 - gera métricas
 * uc003 - atualiza estoque
 * uc004 - cadastra produto
 
 ### Pagamento
-* uc005 - gera pagamento
-* uc006 - registra pagamento
+* uc005 - realiza pagamento
+* uc006 - recebe pagamento
 
 ### Pedido
-* uc007 - gera pedido
-* uc008 - gere pedido fornecedor
-* uc009 - emite nota fiscal
+* uc007 - realiza pedido
+* uc008 - confirma recebimento
 
 ## Especificações de UC's
 
