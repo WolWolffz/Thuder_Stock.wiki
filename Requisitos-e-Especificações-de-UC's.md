@@ -11,7 +11,7 @@
 - Ser capaz de analisar variabilidades de fluxo para tomada de ações (indicadores)
 
 ## Diagrama de Casos de Uso
-![Diagrama de Casos de Uso](https://github.com/WolWolffz/Thuder_Stock/blob/5801796988b6648c3478a8087b0403e731815267/diagrama_caso_de_uso.drawio.png)
+![Diagrama de Casos de Uso](https://github.com/WolWolffz/Thuder_Stock/blob/90ff46243bcf31ca5fb075a05d57f9ef734a506a/caso%20de%20uso/diagrama_caso_de_uso.png)
 
 ## Lista de Casos de Uso
 
