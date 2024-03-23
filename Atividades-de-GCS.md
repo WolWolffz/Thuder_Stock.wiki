@@ -6,6 +6,13 @@
 
 📦 As Atividades de Gerenciamento de Cadeia de Suprimentos (GCS) englobam uma série de práticas essenciais, como planejamento da demanda, aquisição de matérias-primas, gestão de estoque, produção, logística, gestão de fornecedores, pedidos e devoluções. Essas atividades visam otimizar a eficiência e a eficácia de toda a cadeia de suprimentos, desde a obtenção de materiais até a entrega final aos clientes, garantindo satisfação e excelência operacional. 🏭📊🚚
 
+### Descrição das Alterações:
+
+Realizaremos alterações na Thunder Stock de forma ágil e colaborativa, identificando necessidades, planejando em sprints, mantendo comunicação constante entre a equipe, implementando incrementalmente e revisando periodicamente para garantir qualidade e valor.
+
+### Responsável pelo controle:
+Gestor do Projeto - Guilherme Reis
+
 ## 🚧​ ICS - Itens de Configuração de Software 🚧​
 
 ### 📊 IC001: Módulo de Controle de Entrada e Saída:
