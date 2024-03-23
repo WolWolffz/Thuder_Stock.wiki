@@ -87,67 +87,73 @@
 ### UC 004 - Realiza Pagamento
 | | Caso de Uso |
 | ------------- | ------------- |
-| Identificador | |
-| Atores |  |
-| Sumário |  |
-| Complexidade |  |
-| Pré-condição |  |
-| Pós-condição |  |
-| Ponto de inclusão |  |
-| Ponto de extensão |  |
+| Identificador | Realiza Pagamento |
+| Atores | Cliente |
+| Sumário | Através de uma integração de terceiros, o cliente paga o pedido realizado através do sistema |
+| Complexidade | média |
+| Pré-condição | Um pedido em nome do cliente deve ter sido realizado |
+| Pós-condição | Pedido deve ser enviado ao fornecedor |
+| Ponto de inclusão | UC005 |
+| Ponto de extensão | N/A |
 
 | ATOR | SISTEMA |
 | -------------- | ----------- |
-|  | |
-|  | |
+| 1 - Após realizar um pedido, o cliente se direciona para aba de pagamento| 2 - O sistema exibe a plataforma de pagamento |
+| 3 - O cliente preenche suas informações de pagamento | |
+| 4 - O cliente envia o pagamento | 5 - O sistema confirma o recebimento do pagamento, enviando para o fornecedor a solicitação do produto |
 
 ### UC 005 - Recebe Pagamento
 | | Caso de Uso |
 | ------------- | ------------- |
-| Identificador | |
-| Atores |  |
-| Sumário |  |
-| Complexidade |  |
-| Pré-condição |  |
-| Pós-condição |  |
-| Ponto de inclusão |  |
-| Ponto de extensão |  |
+| Identificador | Recebe Pagamento |
+| Atores | Cliente, Lojista |
+| Sumário | Lojista recebe através do sistema todas as confirmações da realização do pagamento de um pedido |
+| Complexidade | Alta |
+| Pré-condição | Um pagamento deve ter sido realizado |
+| Pós-condição | N/A |
+| Ponto de inclusão | N/A |
+| Ponto de extensão | N/A |
 
 | ATOR | SISTEMA |
 | -------------- | ----------- |
-|  | |
-|  | |
+| 1 - Cliente finaliza um pagamento | 2 - Sistema emite pedido para o fornecedor |
+| | 3 - Sistema emite uma nota fiscal do pedido através de integração governamental |
+| | 4 - O sistema registra no controle de caixa o pagamento do pedido |
 
 ### UC 006 - Realiza Pedido
 | | Caso de Uso |
 | ------------- | ------------- |
-| Identificador | |
-| Atores |  |
-| Sumário |  |
-| Complexidade |  |
-| Pré-condição |  |
-| Pós-condição |  |
-| Ponto de inclusão |  |
-| Ponto de extensão |  |
+| Identificador | Realiza Pedido |
+| Atores | Cliente |
+| Sumário | Cliente realiza um pedido de um produto |
+| Complexidade | Média |
+| Pré-condição | N/A |
+| Pós-condição | Uma ordem de pagamento dever ser emitida para o pedido |
+| Ponto de inclusão | UC004 |
+| Ponto de extensão | N/A |
 
 | ATOR | SISTEMA |
 | -------------- | ----------- |
-|  | |
-|  | |
+| 1 - Cliente acessa uma interface de compras, realizando um pedido | 2 - O sistema recebe a solicitação do pedido|
+|  | 3 - O sistema emite uma ordem de pagamento para aquele pedido |
 
 ### UC 007 - Confirma Recebimento
 | | Caso de Uso |
 | ------------- | ------------- |
-| Identificador | |
-| Atores |  |
-| Sumário |  |
-| Complexidade |  |
-| Pré-condição |  |
-| Pós-condição |  |
-| Ponto de inclusão |  |
-| Ponto de extensão |  |
+| Identificador | Confirma Recebebimento |
+| Atores | Cliente, Fornecedor |
+| Sumário | O cliente confirma o recebimento do produto enviado pelo fornecedor |
+| Complexidade | Média |
+| Pré-condição | O pagamento de um pedido deve ter sido realizado |
+| Pós-condição | N/A |
+| Ponto de inclusão | UC004 |
+| Ponto de extensão | N/A |
 
 | ATOR | SISTEMA |
 | -------------- | ----------- |
-|  | |
-|  | |
+|  | 1 - Sistema envia para o fornecedor o produto que deve ser enviado|
+| 2 - O fornecedor manufatura o produto | |
+| 3 - O fornecedor envia para o cliente o produto | |
+| 4 - O cliente confirma o recebimento do pedido ||
+|| 5 - O sistema atualiza o status do pedido e notifica o lojista do recebimento |
+
