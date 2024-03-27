@@ -57,8 +57,19 @@ Este módulo visa facilitar e agilizar o processo de implementação do sistema 
 
 ## 📋 Relações das ICS 📋 
 
+<div style="allign:center;">
+<img src="https://github.com/WolWolffz/Thuder_Stock/blob/main/ICS%20modelos/Rela%C3%A7%C3%B5es%20das%20ICS.png?raw=true" alt="logo"/>
+</div> <br>
+
 ## ✏️​ Fluxo /  Processo de Alteração ✏️​ 
+
+<div style="allign:center;">
+<img src="https://github.com/WolWolffz/Thuder_Stock/blob/main/ICS%20modelos/Processo%20de%20altera%C3%A7%C3%A3o.png?raw=true" alt="logo"/>
+</div> <br>
 
 ## 🗂️​ Fluxo / Processo de Controle de Versionamento 🗂️​
 
+<div style="allign:center;">
+<img src="https://github.com/WolWolffz/Thuder_Stock/blob/main/ICS%20modelos/Processo%20de%20controle%20de%20vers%C3%A3o.png?raw=true" alt="logo"/>
+</div> <br>
 
