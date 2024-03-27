@@ -30,10 +30,10 @@
 
 ## Especificações de UC's
 
-### UC 001 - Gerar Métricas
+### UC 001 - Gera Métricas
 | | Caso de Uso |
 | ------------- | ------------- |
-| Identificador | gerar métricas |
+| Identificador | gera métricas |
 | Atores | lojista |
 | Sumário | Geração de relatórios e métricas realizados para o sistema |
 | Complexidade | Baixa |
@@ -48,7 +48,7 @@
 |   | 3 - sistema separa os dados |
 | 4 - lojista solicita o relatório | 5 - sistema entrega o documento no padrão especificado |
 
-### UC 002 - Atualizar Estoque
+### UC 002 - Atualiza Estoque
 | | Caso de Uso |
 | ------------- | ------------- |
 | Identificador | atualiza estoque |
@@ -66,7 +66,7 @@
 | 3 - Lojista solicita a atualização do estoque| 4 - Sistema separa as informações e faz a atualização |
 |   | 5 - Sistema notifica o status da atualização |
 
-### UC 003 - Cadastrar Produto
+### UC 003 - Cadastra Produto
 | | Caso de Uso |
 | ------------- | ------------- |
 | Identificador | Cadastra Produto |
