@@ -11,7 +11,11 @@
 - Ser capaz de analisar variabilidades de fluxo para tomada de ações (indicadores)
 
 ## Diagrama de Casos de Uso
-![Diagrama de Casos de Uso](https://github.com/WolWolffz/Thuder_Stock/blob/4b92000636f333d9f80352ddf5f6ecf7a90a39f1/Diagrama%20UC/diagrama_UC.png)
+
+<div style="allign:center;">
+<img src="https://github.com/WolWolffz/Thuder_Stock/blob/main/diagramas%20ucs/diagrama%20uc.png?raw=true" alt="logo"/>
+</div> <br>
+
 
 ## Lista de Casos de Uso
 
