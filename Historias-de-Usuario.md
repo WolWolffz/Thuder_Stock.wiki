@@ -4,3 +4,8 @@
 
 ## 📑​ Descrição das Historias de Usuário 📑​
 
+|ID|História|Critérios|
+|---|---|---|
+|H1|bababa|bebebe|
+|H2|bibibib|bobob|
+
