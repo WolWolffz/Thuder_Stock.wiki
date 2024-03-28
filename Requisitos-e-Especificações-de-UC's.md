@@ -17,7 +17,7 @@
 
 ### Estoque
 * uc001 - gera métricas
-* uc002 - atualiza estoque
+* uc002 - Atualizar Especificações do Estoque
 * uc003 - cadastra produto
 
 ### Pagamento
@@ -48,10 +48,10 @@
 |   | 3 - sistema separa os dados |
 | 4 - lojista solicita o relatório | 5 - sistema entrega o documento no padrão especificado |
 
-### UC 002 - Atualiza Estoque
+### UC 002 - Atualizar Especificações do Estoque
 | | Caso de Uso |
 | ------------- | ------------- |
-| Identificador | atualiza estoque |
+| Identificador | Atualizar Especificações do Estoque |
 | Atores | Lojista |
 | Sumário | Sistema irá atualizar o estoque de acordo com as novas mudanças |
 | Complexidade | Baixa |
