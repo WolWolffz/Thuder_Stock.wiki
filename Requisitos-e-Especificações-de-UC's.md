@@ -13,7 +13,7 @@
 ## Diagrama de Casos de Uso
 
 <div style="allign:center;">
-<img src="https://github.com/WolWolffz/Thuder_Stock/blob/main/diagramas%20ucs/diagrama%20uc.png?raw=true" alt="logo"/>
+<img src="https://github.com/WolWolffz/Thuder_Stock/blob/main/diagrama%20Casos%20de%20Uso/diagrama%20ucs.png?raw=true" alt="logo"/>
 </div> <br>
 
 
