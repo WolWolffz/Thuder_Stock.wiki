@@ -21,9 +21,8 @@
 |H2| Como lojista, eu preciso atualizar as especificações do sistema de estoque e seus produtos. | Atualizar Estoque. |
 |H3| Como lojista, eu preciso cadastrar novos produtos no estoque. | Cadastrar Produtos. |
 |H4| Como cliente, eu preciso requisitar um pedido ao estoque. | Realizar Pedido. |
-|H5| Como cliente, eu preciso realizar o pagamento de um pedido. | Realizar Pagamento. |
-|H6| Como cliente, eu gostaria de confirmar o recebimento de um pedido. | Confirmar Recebimento. |
-|H7| Como fornecedor, eu preciso fazer os produtos de um pedido | Notificar Fornecedor. |
+|H5| Como cliente, eu gostaria de confirmar o recebimento de um pedido. | Confirmar Recebimento. |
+|H6| Como fornecedor, eu preciso fazer os produtos de um pedido | Notificar Fornecedor. |
 
 ## 📑​Prioridades 📑​
 
@@ -33,6 +32,5 @@
 | 2 | Atualizar Especificações Estoque | Média |
 | 3 | Cadastra Produto | Alta |
 | 4 | Realiza Pedido | Alta |
-| 5 | Realiza Pagamento | Média |
-| 6 | Confirma Recebimento | Baixa |
-| 7 | Notifica Fornecedor | Alta |
+| 5 | Confirma Recebimento | Baixa |
+| 6 | Notifica Fornecedor | Alta |
