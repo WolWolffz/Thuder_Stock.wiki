@@ -84,7 +84,7 @@
 | 3 - Lojista informa os dados solicitados | 4 - sistema Armazena os dados Solicitados |
 |   | 5 -  Sistema notifica o status da atualização  |
 
-### UC 006 - Realiza Pedido
+### UC 004 - Realiza Pedido
 | | Caso de Uso |
 | ------------- | ------------- |
 | Identificador | Realiza Pedido |
@@ -102,7 +102,7 @@
 |  | 3 - O sistema emite uma notificação para o lojista sobre a realização do pedido e uma notificação para o fornecedor manufaturar os produtos do pedido |
 |  | 4 - O sistema registra no controle de caixa o pagamento do pedido |
 
-### UC 007 - Confirma Recebimento
+### UC 005 - Confirma Recebimento
 | | Caso de Uso |
 | ------------- | ------------- |
 | Identificador | Confirma Recebebimento |
