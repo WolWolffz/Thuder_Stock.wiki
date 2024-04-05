@@ -126,17 +126,11 @@ Assim como nos outros 2, a parte do sistema auxilia na troca de mensagens entre 
 
 ### Especificação de Tarefas
 
-| Nome da Tarefa | Realizar Pedido de Um Produto |
+| Nome da Tarefa | Realizar Pedido de um Produto |
 |----|----|
-| Dados de Entrada | Produtos selecionados |
-| Dados de Saída | Requisição de Pedido |
-| Detalhamento | Cliente realiza o pedido através de plataforma de loja que interage com o sistema |
-
-| Nome da Tarefa | Realizar o Pagamento |
-|----|----|
-| Dados de Entrada | Ordem de Pagamento |
-| Dados de Saída | Notificação de Confirmação de Pagamento |
-| Detalhamento | Cliente realiza o pagamento através da ordem emitida pela aplicação bancária |
+| Dados de Entrada | |
+| Dados de Saída | Produtos dentro do pedido |
+| Detalhamento | Cliente compra, através de uma plataforma, os produtos da loja registrados no estoque |
 
 | Nome da Tarefa | Confirmar Recebimento do Produto |
 |----|----|
@@ -144,23 +138,17 @@ Assim como nos outros 2, a parte do sistema auxilia na troca de mensagens entre 
 | Dados de Saída | Notificação de recebimento |
 | Detalhamento | Cliente confirma o recebimento do produto enviado pela fornecedora |
 
-| Nome da Tarefa | Gerar Pedido e Ordem de Pagamento |
+| Nome da Tarefa | Gerar Pedido de Produtos |
 |----|----|
 | Dados de Entrada | Pedido realizado pelo cliente (produtos) |
-| Dados de Saída | Ordem de pagamento e notificação de pedido |
-| Detalhamento | Cliente realiza o pedido, com o sistema gerando a ordem de pagamento na aplicação bancária e notificando o lojista sobre compra |
+| Dados de Saída | notificação de pedido |
+| Detalhamento | Cliente realiza o pedido, com o sistema notificando o lojista sobre compra e registrando a movimentação nos controles internos |
 
 | Nome da Tarefa | Gerar Pedido para Fornecedor |
 |----|----|
 | Dados de Entrada | Produtos de um Pedido |
 | Dados de Saída | Notificação de confecção dos produtos |
 | Detalhamento | Fornecedor é notificado para produzir os produtos com pagamento confirmado |
-
-| Nome da Tarefa | Emitir NF |
-|----|----|
-| Dados de Entrada | Dados de pagamento e produtos adquiridos |
-| Dados de Saída | Nota Fiscal |
-| Detalhamento | Sistema emite a nota fiscal através da aplicação governamental |
 
 | Nome da Tarefa | Enviar o Produto para Cliente |
 |----|----|
