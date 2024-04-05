@@ -1,4 +1,6 @@
-# 📦 *THUNDERSTOCK* 📦
+<div style="allign:center;">
+<img src="https://github.com/WolWolffz/Thuder_Stock/blob/main/Banners/banner%20logo.png?raw=true" alt="logo"/>
+</div> <br>
 
 # Gestão
 * ### [Sobre](https://github.com/WolWolffz/Thuder_Stock/wiki)
