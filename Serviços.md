@@ -2,7 +2,7 @@
 <img src="https://github.com/WolWolffz/Thuder_Stock/blob/main/Banners/banner%20servico.png?raw=true" alt="logo"/>
 </div> <br>
 
-#Tarefas Identificadas
+# Tarefas Identificadas
 Identificamos as seguintes tarefas individuais na estrutura do sistema
 
 |Titulo Tarefa|Origem|
