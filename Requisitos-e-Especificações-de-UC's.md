@@ -24,13 +24,9 @@
 * uc002 - Atualizar Especificações do Estoque
 * uc003 - cadastra produto
 
-### Pagamento
-* uc004 - realiza pagamento
-* uc005 - recebe pagamento
-
 ### Pedido
-* uc006 - realiza pedido
-* uc007 - confirma recebimento
+* uc004 - realiza pedido
+* uc005 - confirma recebimento
 
 ## Especificações de UC's
 
@@ -88,42 +84,6 @@
 | 3 - Lojista informa os dados solicitados | 4 - sistema Armazena os dados Solicitados |
 |   | 5 -  Sistema notifica o status da atualização  |
 
-### UC 004 - Realiza Pagamento
-| | Caso de Uso |
-| ------------- | ------------- |
-| Identificador | Realiza Pagamento |
-| Atores | Cliente |
-| Sumário | Através de uma integração de terceiros, o cliente paga o pedido realizado através do sistema |
-| Complexidade | média |
-| Pré-condição | Um pedido em nome do cliente deve ter sido realizado |
-| Pós-condição | Pedido deve ser enviado ao fornecedor |
-| Ponto de inclusão | UC005 |
-| Ponto de extensão | N/A |
-
-| ATOR | SISTEMA |
-| -------------- | ----------- |
-| 1 - Após realizar um pedido, o cliente se direciona para aba de pagamento| 2 - O sistema exibe a plataforma de pagamento |
-| 3 - O cliente preenche suas informações de pagamento | |
-| 4 - O cliente envia o pagamento | 5 - O sistema confirma o recebimento do pagamento, enviando para o fornecedor a solicitação do produto |
-
-### UC 005 - Recebe Pagamento
-| | Caso de Uso |
-| ------------- | ------------- |
-| Identificador | Recebe Pagamento |
-| Atores | Cliente, Lojista |
-| Sumário | Lojista recebe através do sistema todas as confirmações da realização do pagamento de um pedido |
-| Complexidade | Alta |
-| Pré-condição | Um pagamento deve ter sido realizado |
-| Pós-condição | N/A |
-| Ponto de inclusão | N/A |
-| Ponto de extensão | N/A |
-
-| ATOR | SISTEMA |
-| -------------- | ----------- |
-| 1 - Cliente finaliza um pagamento | 2 - Sistema emite pedido para o fornecedor |
-| | 3 - Sistema emite uma nota fiscal do pedido através de integração governamental |
-| | 4 - O sistema registra no controle de caixa o pagamento do pedido |
-
 ### UC 006 - Realiza Pedido
 | | Caso de Uso |
 | ------------- | ------------- |
@@ -132,14 +92,15 @@
 | Sumário | Cliente realiza um pedido de um produto |
 | Complexidade | Média |
 | Pré-condição | N/A |
-| Pós-condição | Uma ordem de pagamento dever ser emitida para o pedido |
-| Ponto de inclusão | UC004 |
+| Pós-condição | Uma notificação deve ter sido enviada para o lojista e fornecedor |
+| Ponto de inclusão | N/A |
 | Ponto de extensão | N/A |
 
 | ATOR | SISTEMA |
 | -------------- | ----------- |
 | 1 - Cliente acessa uma interface de compras, realizando um pedido | 2 - O sistema recebe a solicitação do pedido|
-|  | 3 - O sistema emite uma ordem de pagamento para aquele pedido |
+|  | 3 - O sistema emite uma notificação para o lojista sobre a realização do pedido e uma notificação para o fornecedor manufaturar os produtos do pedido |
+|  | 4 - O sistema registra no controle de caixa o pagamento do pedido |
 
 ### UC 007 - Confirma Recebimento
 | | Caso de Uso |
@@ -150,7 +111,7 @@
 | Complexidade | Média |
 | Pré-condição | O pagamento de um pedido deve ter sido realizado |
 | Pós-condição | N/A |
-| Ponto de inclusão | UC004 |
+| Ponto de inclusão | N/A |
 | Ponto de extensão | N/A |
 
 | ATOR | SISTEMA |
