@@ -79,42 +79,6 @@ nesse modelo to-be o gerenciador de arquivos vai facilitar a conversa entre o cl
 | Dados de Saída | |
 | Detalhamento | O sistema adiciona na base os novos produtos cadastrados pelo lojista |
 
-### 💳 To-be pagamento 💳
-<br>
-
-
-<div style="text-align:center;">
-<img src="https://github.com/WolWolffz/Thuder_Stock/blob/main/Modelos%20de%20Processos%20As-Is%20e%20To-Be/ModeloToBe-pagamento.png?raw=true" alt="logo"/>
-</div> <br>
-
-no caso do pagamento o sistema vai auxiliar na emissão do pagamento e registros do controle de caixa, bem como o recebimento do pagamento do produto proveniente do cliente
-
-### Especificações de tarefas
-
-| Nome da Tarefa | Realiza Pagamento |
-|----|----|
-| Dados de Entrada | Ordem de Pagamento |
-| Dados de Saída | Confirmação de pagamento realizado e nota fiscal |
-| Detalhamento | Cliente realiza o pagamento através da ordem de pagamento emitida pela aplicação bancária |
-
-| Nome da Tarefa | Recebe Pagamento |
-|----|----|
-| Dados de Entrada | Notificação de Pagamento e Nota Fiscal |
-| Dados de Saída | |
-| Detalhamento | Lojista recebe pagamento através da aplicação bancária e emissão da nota fiscal |
-
-| Nome da Tarefa | Gerar pedido de pagamento |
-|----|----|
-| Dados de Entrada | produtos do pedido |
-| Dados de Saída | ordem de pagamento |
-| Detalhamento | Sistema gera o pedido de pagamento através da aplicação bancária |
-
-| Nome da Tarefa | Registrar no controle de caixa |
-|----|----|
-| Dados de Entrada | Confirmação do pagamento |
-| Dados de Saída | |
-| Detalhamento | O sistema registra no caixa do estoque a transação de produtos e valores após a confirmação do pagamento |
-
 ### 🛒 To-be pedido 🛒
 <br>
 
@@ -143,6 +107,12 @@ Assim como nos outros 2, a parte do sistema auxilia na troca de mensagens entre 
 | Dados de Entrada | Pedido realizado pelo cliente (produtos) |
 | Dados de Saída | notificação de pedido |
 | Detalhamento | Cliente realiza o pedido, com o sistema notificando o lojista sobre compra e registrando a movimentação nos controles internos |
+
+| Nome da Tarefa | Registrar no controle de caixa |
+|----|----|
+| Dados de Entrada | Pedido realizado pelo cliente |
+| Dados de Saída | |
+| Detalhamento | O sistema registra no caixa do estoque a transação de produtos e valores após a confirmação do pedido|
 
 | Nome da Tarefa | Gerar Pedido para Fornecedor |
 |----|----|
