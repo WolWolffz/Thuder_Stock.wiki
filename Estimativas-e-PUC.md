@@ -17,7 +17,7 @@ Tabela completa
 |uc005 - confirma recebimento| 3 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 |Total| 13 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 
-Calculando os valores dos PUCs usando o valor do DA=21
+Calculando os valores dos PUCs usando o valor do DA=23
 
 Valores
 Calcule o esforço, prazo e custo do projeto levando em consideração: tamanho da equipe, valor hora de trabalho = $80,00, jornada de trabalho de 8 horas e uma estimativa de 20horas por PUC.
