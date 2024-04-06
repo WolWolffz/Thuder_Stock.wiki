@@ -16,3 +16,24 @@ Tabela completa
 |uc004 - realiza pedido| 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 |uc005 - confirma recebimento| 3 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 |Total| 13 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+
+Calculando os valores dos PUCs usando o valor do DA=21
+
+Valores
+Calcule o esforço, prazo e custo do projeto levando em consideração: tamanho da equipe, valor hora de trabalho = $80,00, jornada de trabalho de 8 horas e uma estimativa de 20horas por PUC.
+
+PA = PNAC
+PUC = (PADA)/36
+
+# Dimensões 
+
+Dimensão Organizacional: 4
+Dimensão de infraestrutura de desenvolvimento:3
+Dimensão da equipe:1
+Dimensão da tecnologia:3
+Dimensão de processo:2
+Dimensão de negócio:5
+
+# Detalhamento por UC
+
+
