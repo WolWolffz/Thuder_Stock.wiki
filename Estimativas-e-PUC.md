@@ -59,7 +59,7 @@ Dimensão de negócio: 5 <br>
 
 | UC: | uc004 - realiza pedido |
 |---|---|
-| Tipo de interação: | Complexa (Interface gráfica) |
+| Tipo de interação: | Simples (API) |
 | Regras de negócio: |  |
 | Entidades: |  |
 | Tipo de manipulação: |  |
