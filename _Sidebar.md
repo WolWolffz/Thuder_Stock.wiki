@@ -9,6 +9,8 @@
 * ### [Modelo Canvas](https://github.com/WolWolffz/Thuder_Stock/wiki/Modelo-Canva)
 * ### [Atividades de GCS](https://github.com/WolWolffz/Thuder_Stock/wiki/Atividades-de-GCS)
 * ### [Historias de Usuario](https://github.com/WolWolffz/Thuder_Stock/wiki/Historias-de-Usuario)
+* ### [Estimativas e PUC](https://github.com/WolWolffz/Thuder_Stock/wiki/Estimativas-e-PUC)
+
 
 # Modelagem
 * ### [Modelos As-is e To-be](https://github.com/WolWolffz/Thuder_Stock/wiki/modelo-de-processo-As-Is-e-To‐be)
