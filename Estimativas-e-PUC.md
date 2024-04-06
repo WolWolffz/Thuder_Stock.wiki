@@ -37,30 +37,35 @@ Dimensão de negócio: 5 <br>
 # Detalhamento por UC
 
 | UC: | uc001 - gera métricas |
+|---|---|
 | Tipo de interação: | Complexa (Interface gráfica) |
 | Regras de negócio: |  |
 | Entidades: |  |
 | Tipo de manipulação: |  |
 
 | UC: | uc002 - Atualizar Especificações do Estoque |
+|---|---|
 | Tipo de interação: | Complexa (Interface gráfica) |
 | Regras de negócio: |  |
 | Entidades: |  |
 | Tipo de manipulação: |  |
 
 | UC: | uc003 - cadastra produto |
+|---|---|
 | Tipo de interação: | Complexa (Interface gráfica) |
 | Regras de negócio: |  |
 | Entidades: |  |
 | Tipo de manipulação: |  |
 
 | UC: | uc004 - realiza pedido |
+|---|---|
 | Tipo de interação: | Complexa (Interface gráfica) |
 | Regras de negócio: |  |
 | Entidades: |  |
 | Tipo de manipulação: |  |
 
 | UC: | uc005 - confirma recebimento |
+|---|---|
 | Tipo de interação: | Complexa (Interface gráfica) |
 | Regras de negócio: |  |
 | Entidades: |  |
