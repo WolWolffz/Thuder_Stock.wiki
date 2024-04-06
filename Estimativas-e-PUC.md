@@ -27,12 +27,12 @@ PUC = (PADA)/36
 
 # Dimensões 
 
-Dimensão Organizacional: 4
-Dimensão de infraestrutura de desenvolvimento:3
-Dimensão da equipe:1
-Dimensão da tecnologia:3
-Dimensão de processo:2
-Dimensão de negócio:5
+Dimensão Organizacional: 4 <br>
+Dimensão de infraestrutura de desenvolvimento: 3 <br>
+Dimensão da equipe: 1 <br>
+Dimensão da tecnologia: 3 <br>
+Dimensão de processo: 2 <br>
+Dimensão de negócio: 5 <br>
 
 # Detalhamento por UC
 
