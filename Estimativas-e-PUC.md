@@ -7,3 +7,12 @@
 # Pontos de UC
 
 Tabela completa
+
+| UC | tipo de interação | Regras do negocio | entidades | Tipos de manipulação| Total PNAs | Coeficiente | PA | DA | PUC |
+|---|---|---|---|---|---|---|---|---|---|
+|uc001 - gera métricas| 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+|uc002 - Atualizar Especificações do Estoque| 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+|uc003 - cadastra produto| 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+|uc004 - realiza pedido| 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+|uc005 - confirma recebimento| 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+|Total| 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
