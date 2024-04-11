@@ -28,3 +28,13 @@ Encontrar a solução para problemas específicos é uma tarefa complicada. A Th
 |---|
 |+ Obter Produto pelo nome|
 |+ Inserir Recebimento|
+
+
+## 💼 Gaps Existentes 💼
+
+Encontrar a solução para problemas específicos é uma tarefa complicada. A Thunder Stock tem por objetivo unir as duas pontas dessa corda: um sistema de gerenciamento de mercado de moda focado nas peculiaridades do cliente, aonde o build de aplicação são separados por módulos e pagos por assinatura.
+
+|Serviço Candidato|Operação Candidata|Cenários de Reuso|
+|---|---|---|
+|Estoque|Obter todos os Produtos||
+||Obter produto pelo nome||
