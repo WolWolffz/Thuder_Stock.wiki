@@ -4,8 +4,6 @@
 
 ## 💼 Identificação de Serviços 💼
 
-Encontrar a solução para problemas específicos é uma tarefa complicada. A Thunder Stock tem por objetivo unir as duas pontas dessa corda: um sistema de gerenciamento de mercado de moda focado nas peculiaridades do cliente, aonde o build de aplicação são separados por módulos e pagos por assinatura.
-
 |<< Serviço Estoque >>|
 |---|
 |Tipo: Tarefa|
@@ -45,8 +43,6 @@ Encontrar a solução para problemas específicos é uma tarefa complicada. A Th
 |+ Excluir destinatário|
 
 ## 💼 Gaps Existentes 💼
-
-Encontrar a solução para problemas específicos é uma tarefa complicada. A Thunder Stock tem por objetivo unir as duas pontas dessa corda: um sistema de gerenciamento de mercado de moda focado nas peculiaridades do cliente, aonde o build de aplicação são separados por módulos e pagos por assinatura.
 
 |Serviço Candidato|Operação Candidata|Cenários de Reuso|
 |---|---|---|
