@@ -8,27 +8,34 @@ Encontrar a solução para problemas específicos é uma tarefa complicada. A Th
 
 |<< Serviço Estoque >>|
 |---|
+|Tipo: Tarefa|
+|+ Obter todos os Produtos no estoque|
+|+ Obter produtos por especificação|
+|+ Inserir novo produto ao estoque|
+|+ Definir parâmetros e especificações|
+|+ Registra no controle de caixa|
+|+ Inserir novo fornecedor ao estoque|
+|+ Gerar métricas de operação|
+|+ Gerar pedido de Produtos|
+|- Requisitar Produto a Fornecedor|
+
+|<< Serviço Produto>>|
+|---|
+|Tipo: Entidade|
+|+ Inserir Produto|
+|+ Obter Produto por identificador|
+|+ Obter produtos por especificação|
 |+ Obter todos os Produtos|
-|+ Obter produto pelo nome|
+|+ Excluir Produto|
 
-|<< Serviço Lojista >>|
+|<< Serviço Fornecedor>>|
 |---|
-|+ Inserir Produtos|
-|+ Consultar Produtos|
-|+ Atualizar Produtos|
-|+ Obter Métricas|
-
-|<< Serviço Cliente >>|
-|---|
-|+ Obter Produto pelo nome|
-|+ Inserir Pedido|
-|+ Inserir Recebimento|
-
-|<< Serviço Fornecedor >>|
-|---|
-|+ Obter Produto pelo nome|
-|+ Inserir Recebimento|
-
+|Tipo: Entidade|
+|+ Inserir Fornecedor|
+|+ Obter Fornecedor por identificador|
+|+ Obter Fornecedor por Produtos|
+|+ Obter todos os Fornecedores|
+|+ Excluir Fornecedor|
 
 ## 💼 Gaps Existentes 💼
 
