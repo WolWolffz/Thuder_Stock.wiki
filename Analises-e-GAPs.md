@@ -18,7 +18,7 @@ Esses serviços fundamentais garantem que o Thunder Stock atenda aos requisitos 
 |+ Inserir novo fornecedor ao estoque|
 |+ Gerar métricas de operação|
 |+ Gerar pedido de Produtos|
-|- Requisitar Produto a Fornecedor|
+|+ Requisitar Produto a Fornecedor|
 
 |<< Serviço Produto>>|
 |---|
