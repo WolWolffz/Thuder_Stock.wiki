@@ -47,13 +47,11 @@ Esses serviços fundamentais garantem que o Thunder Stock atenda aos requisitos 
 
 ## 🕳️ Gaps Existentes 🕳️
 
-Documentação Detalhada: O texto fornecido apresenta uma visão geral do sistema Thunder Stock, mas pode se beneficiar de uma documentação mais detalhada, incluindo instruções de instalação, guias de uso e exemplos práticos. <br>
+Documentação Detalhada: O texto fornecido em toda esta wiki apresenta uma visão geral do sistema Thunder Stock, mas pode se beneficiar de uma documentação mais detalhada, incluindo instruções de instalação, guias de uso e exemplos práticos e até mesmo um tour de uso do produto. <br>
 
-Integração com Ferramentas de Desenvolvimento: Não há menção de como o Thunder Stock se integra com ferramentas de desenvolvimento como o GitHub, o que poderia facilitar o desenvolvimento colaborativo e o versionamento do código. <br>
+Integração com Ferramentas de Desenvolvimento: Todo o controle de desenvolvimento se integra com ferramentas de desenvolvimento do GitHub, o que poderia facilitar o desenvolvimento colaborativo e o versionamento de maneira eficiente de todo o código. <br>
 
-Gerenciamento de Mudanças: Não fica claro como o Thunder Stock lida com o gerenciamento de mudanças e atualizações no sistema, especialmente em relação aos requisitos de escalabilidade e expansibilidade. <br>
-
-Monitoramento e Análise de Desempenho: Embora haja menção a relatórios e métricas, não está claro como o sistema monitora seu próprio desempenho e oferece insights para melhorias contínuas. <br><br>
+Gerenciamento de Mudanças: Nós da Thunder Stock lidamos com o gerenciamento de mudanças e atualizações no sistema de maneira padrão aonde temos ambientes de desenvolvimento e o ambiente de produção, então em caso de mudanças, testes e validades serão realizados no ambiente de testes, no melhor caso passaríamos pela fase de implementação no sistema de Produção. <br>
 
 ### 🔄Possíveis Reusos: 🔄
 
