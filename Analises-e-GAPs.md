@@ -55,7 +55,7 @@ Gerenciamento de Mudanças: Não fica claro como o Thunder Stock lida com o gere
 
 Monitoramento e Análise de Desempenho: Embora haja menção a relatórios e métricas, não está claro como o sistema monitora seu próprio desempenho e oferece insights para melhorias contínuas. <br><br>
 
-### Possíveis Reusos: 
+### 🔄Possíveis Reusos: 🔄
 
 Modelo de Documentação: O modelo de texto da wiki do GitHub pode ser reutilizado para criar uma documentação detalhada para o Thunder Stock, incluindo seções como "Instalação", "Guia de Uso" e "Contribuição". <br>
 
