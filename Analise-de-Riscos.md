@@ -1,0 +1,9 @@
+|Risco|Tipo de Risco|Impacto|Probabilidade|Importância|Plano de Mitigação|Plano de Contingência|
+|---|---|---|---|---|---|---|
+|A equipe é composta por poucos integrantes (2), e isso pode gerar atrasos.|Pessoas|Médio|Média|Baixa|Manter um cronograma bem calculado e distribuido entre os integrantes da equipe||
+|Clientes podem ter exigências sobre o sistema ainda não esclarecidas, o que acarretaria em atrasos e novas implementações|Pessoas|Baixo|Alta|Média|||
+|O mercado pode não aceitar a proposta to-be, exigindo replanejamento e re-estruturação|Pessoas|Alto|Média|Alta|Estudar de primeira mão as opções, exigências e necessidades do mercado|Travar todo desenvolvimento e reorganizar a estruturação com base em pesquisas de mercado|
+|Não haverão investidores ou clientes antes do produto estar pronto, tornando o desenvolvimento custoso e sem retorno algum até as fases finais do projeto|Projeto|Médio|Alta|Alta|Procurar investidores e clientes que estejam dispostas a participar do projeto de forma a injetar incentivo financeiro|Tornar o sistema um produto fechado e de prateleira|
+|Sistemas de integração em duas frentes - loja e fornecedor - torna necessária a utilização de tecnologias ainda não tão bem estudadas|Tecnologia|Baixo|Média|Baixa|||
+|Os requisitos podem mudar, a depender de novas exigências feitas por clientes ou pesquisas de mercado|Projeto|Alto|Baixa|Média|Elaborar pesquisas substânciais de mercado para definir bem os requisitos||
+||||||||
