@@ -64,9 +64,3 @@ Práticas de Gerenciamento de Mudanças: As práticas e ferramentas de gerenciam
 Análise de Desempenho e Monitoramento: Ferramentas de monitoramento de desempenho e análise de dados do GitHub podem ser incorporadas ao Thunder Stock para monitorar e analisar o desempenho do sistema, identificando áreas de melhoria e otimização. <br>
 
 Ao identificar esses gaps e possíveis reusos, podemos melhorar a documentação, integrar o sistema ao ambiente de desenvolvimento e implementar práticas de gerenciamento e análise para aprimorar o Thunder Stock. <br>
-
-
-|Serviço Candidato|Operação Candidata|Cenários de Reuso|
-|---|---|---|
-|Estoque|Obter todos os Produtos||
-||Obter produto pelo nome||
