@@ -11,7 +11,7 @@
 * ### [Historias de Usuario](https://github.com/WolWolffz/Thuder_Stock/wiki/Historias-de-Usuario)
 * ### [Estimativas e PUC](https://github.com/WolWolffz/Thuder_Stock/wiki/Estimativas-e-PUC)
 * ### [Analises e GAP's](https://github.com/WolWolffz/Thuder_Stock/wiki/Analises-e-GAPs)
-
+* ### [Analise de Riscos](https://github.com/WolWolffz/Thuder_Stock/wiki/Analise-de-Riscos)
 
 # Modelagem
 * ### [Modelos As-is e To-be](https://github.com/WolWolffz/Thuder_Stock/wiki/modelo-de-processo-As-Is-e-To‐be)
