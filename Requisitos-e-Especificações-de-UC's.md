@@ -21,8 +21,10 @@
 
 ### Estoque
 * uc001 - gera métricas
-* uc002 - Atualizar Especificações do Estoque
+* uc002 - Atualizar Preços do Produto
 * uc003 - cadastra produto
+* uc006 - Atualizar Imagens do Produto
+* uc007 - Atualizar Quantidade do Estoque
 
 ### Pedido
 * uc004 - realiza pedido
@@ -48,22 +50,22 @@
 |   | 3 - sistema separa os dados |
 | 4 - lojista solicita o relatório | 5 - sistema entrega o documento no padrão especificado |
 
-### UC 002 - Atualizar Especificações do Estoque
+### UC 002 - Atualizar Preços do Produto
 | | Caso de Uso |
 | ------------- | ------------- |
-| Identificador | Atualizar Especificações do Estoque |
+| Identificador | UC002 |
 | Atores | Lojista |
-| Sumário | Sistema irá atualizar o estoque de acordo com as novas mudanças |
+| Sumário | Sistema irá atualizar os preços do produto no estoque |
 | Complexidade | Baixa |
-| Pré-condição |  |
+| Pré-condição | Deve haver um produto cadastrado no estoque |
 | Pós-condição |  |
 | Ponto de inclusão | Não Há |
 | Ponto de extensão | Não Há |
 
 | ATOR | SISTEMA |
 | -------------- | ----------- |
-| 1 - Lojista informa as novas mudanças ao sistema | 2 - Sistema recebe os dados passados  |
-| 3 - Lojista solicita a atualização do estoque| 4 - Sistema separa as informações e faz a atualização |
+| 1 - Lojista informa o código do produto | 2 - Sistema mostra os dados do produto solicitado  |
+| 3 - Lojista muda os dados de preço do produto | 4 - Sistema salva os novos dados |
 |   | 5 - Sistema notifica o status da atualização |
 
 ### UC 003 - Cadastra Produto
@@ -121,4 +123,40 @@
 | 3 - O fornecedor envia para o cliente o produto | |
 | 4 - O cliente confirma o recebimento do pedido ||
 || 5 - O sistema atualiza o status do pedido e notifica o lojista do recebimento |
+
+### UC 006 - Atualizar Imagens do Produto
+| | Caso de Uso |
+| ------------- | ------------- |
+| Identificador | UC006 |
+| Atores | Lojista |
+| Sumário | Sistema irá atualizar as imagens do produto no estoque |
+| Complexidade | Baixa |
+| Pré-condição | Deve haver um produto cadastrado no estoque |
+| Pós-condição |  |
+| Ponto de inclusão | Não Há |
+| Ponto de extensão | Não Há |
+
+| ATOR | SISTEMA |
+| -------------- | ----------- |
+| 1 - Lojista informa o código do produto | 2 - Sistema mostra os dados do produto solicitado  |
+| 3 - Lojista envia novas imagens para aquele produto | 4 - Sistema salva as novas imagens |
+|   | 5 - Sistema notifica o status da atualização |
+
+### UC 007 - Atualizar Quantidade do Estoque
+| | Caso de Uso |
+| ------------- | ------------- |
+| Identificador | UC007 |
+| Atores | Lojista |
+| Sumário | Sistema irá atualizaras quantidades de produtos no estoque |
+| Complexidade | Baixa |
+| Pré-condição | Deve haver um produto cadastrado no estoque |
+| Pós-condição |  |
+| Ponto de inclusão | Não Há |
+| Ponto de extensão | Não Há |
+
+| ATOR | SISTEMA |
+| -------------- | ----------- |
+| 1 - Lojista informa o código do produto | 2 - Sistema mostra a quantidade de produtos com aquele código  |
+| 3 - Lojista muda a quantidade de unidades manualmente | 4 - Sistema salva os novos dados |
+|   | 5 - Sistema notifica o status da atualização |
 
