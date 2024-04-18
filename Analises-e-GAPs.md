@@ -45,6 +45,10 @@ Esses serviços fundamentais garantem que o Thunder Stock atenda aos requisitos 
 |+ Inserir novo destinatário|
 |+ Excluir destinatário|
 
+<div style="allign:center;">
+<img src="https://github.com/WolWolffz/Thuder_Stock/blob/main/Servicos/distribuicao%20de%20servicos.png?raw=true" alt="logo"/>
+</div> <br>
+
 ## 🕳️ Gaps Existentes 🕳️
 
 Documentação Detalhada: O texto fornecido em toda esta wiki apresenta uma visão geral do sistema Thunder Stock, mas pode se beneficiar de uma documentação mais detalhada, incluindo instruções de instalação, guias de uso e exemplos práticos e até mesmo um tour de uso do produto. <br>
