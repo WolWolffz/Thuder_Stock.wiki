@@ -13,7 +13,7 @@ Esses serviços fundamentais garantem que o Thunder Stock atenda aos requisitos 
 |+ Obter todos os Produtos no estoque|
 |+ Obter produtos por especificação|
 |+ Inserir novo produto ao estoque|
-|+ Definir parâmetros e especificações|
+|+ Editar parâmetros e especificações|
 |+ Registra no controle de caixa|
 |+ Inserir novo fornecedor ao estoque|
 |+ Gerar métricas de operação|
@@ -27,6 +27,9 @@ Esses serviços fundamentais garantem que o Thunder Stock atenda aos requisitos 
 |+ Obter Produto por identificador|
 |+ Obter produtos por especificação|
 |+ Obter todos os Produtos|
+|+ Editar preço do produto|
+|+ Editar imagens do produto|
+|+ Editar quantidade em estoque|
 |+ Excluir Produto|
 
 |<< Serviço Fornecedor>>|
