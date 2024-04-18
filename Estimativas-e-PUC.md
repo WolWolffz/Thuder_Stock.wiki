@@ -10,25 +10,27 @@ Tabela completa
 
 | UC | tipo de interação | Regras do negocio | entidades | Tipos de manipulação| Total PNAs | Coeficiente | PA | DA | PUC |
 |---|---|---|---|---|---|---|---|---|---|
-|uc001 - gera métricas| 3 | 2 | 3+ | 1 | 9 | 1 | 9 | 18 | 4,5 |
-|uc002 - Atualizar Especificações do Estoque| 3 | 1 | 2 | 3 | 9 | 1 | 9 | 18 | 4,5 |
-|uc003 - cadastra produto| 3 | 1 | 2 | 2 | 8 | 1 | 8 | 18 | 4 |
-|uc004 - realiza pedido| 1 | 1 | 3 | 2 | 7 | 1 | 7 | 18 | 3,5 |
-|uc005 - confirma recebimento| 1 | 1 | 1 | 3 | 6 | 1 | 6 | 18 | 3 |
-|Total| 13 | 6 | 11 | 11 | 39 | - | 39 | - | 19,5 |
+|uc001 - gera métricas| 3 | 2 | 3+ | 1 | 9 | 1 | 9 | 23 | 5,75 |
+|uc002 - atualizar preços do produto| 3 | 1 | 1 | 3 | 8 | 1 | 8 | 23 | 5,1 |
+|uc003 - cadastra produto| 3 | 1 | 2 | 2 | 8 | 1 | 8 | 23 | 5,1 |
+|uc004 - realiza pedido| 1 | 1 | 3 | 2 | 7 | 1 | 7 | 23 | 4,47 |
+|uc005 - confirma recebimento| 1 | 1 | 1 | 3 | 6 | 1 | 6 | 23 | 3,83 |
+|uc006 - atualizar imagem do produto| 3 | 1 | 1 | 3 | 8 | 1 | 8 | 23 | 5,1 |
+|uc007 - atualizar quantidade do estoque| 3 | 1 | 1 | 3 | 8 | 1 | 8 | 23 | 5,1 |
+|Total| 13 | 6 | 11 | 11 | 39 | - | 39 | - | 34,45 |
 
-Calculando os valores dos PUCs usando o valor do DA=23
+Calculando os valores dos PUCs usando o valor do DA=23, não 18 como calculado mais abaixo.
 
 Valores
 Calcule o esforço, prazo e custo do projeto levando em consideração: tamanho da equipe, valor hora de trabalho = $80,00, jornada de trabalho de 8 horas e uma estimativa de 20horas por PUC.
 
-PA = PNA\*C = 39
+PA = PNA\*C = total 39
 
-PUC = (PA\*DA)/36 = 19,5
+PUC = (PA\*DA)/36 = total 34,45
 
-levando em consideração 20 horas por PUC e 8 horas semanais, o projeto levará **390 horas**, ou cerca de **49 dias divididos para 2 pessoas**, o que dá cerca de **25 dias até a conclusão**.
+levando em consideração 20 horas por PUC e 8 horas semanais, o projeto levará **689 horas**, ou cerca de **86 dias divididos para 2 pessoas**, o que dá cerca de **43 dias até a conclusão**.
 
-O custo estimado do projeto, levando em consideração o tempo e valor da hora de trabalho, será de R$31.200,00.
+O custo estimado do projeto, levando em consideração o tempo e valor da hora de trabalho, será de R$55.120,00.
 
 # Dimensões 
 
@@ -51,11 +53,11 @@ Coeficiente = 1
 | Entidades: | 3+ |
 | Tipo de manipulação: | Leitura - 1 |
 
-| UC: | uc002 - Atualizar Especificações do Estoque |
+| UC: | uc002 - atualizar preço do produto |
 |---|---|
 | Tipo de interação: | Complexa (Interface gráfica) |
 | Regras de negócio: | 1 |
-| Entidades: | 2 |
+| Entidades: | 1 |
 | Tipo de manipulação: | Atualizar - 3 |
 
 | UC: | uc003 - cadastra produto |
@@ -75,6 +77,20 @@ Coeficiente = 1
 | UC: | uc005 - confirma recebimento |
 |---|---|
 | Tipo de interação: | Simples (API) |
+| Regras de negócio: | 1 |
+| Entidades: | 1 |
+| Tipo de manipulação: | Atualizar - 3 |
+
+| UC: | uc006 - atualizar imagem do produto |
+|---|---|
+| Tipo de interação: | Complexa (Interface Gráfica) |
+| Regras de negócio: | 1 |
+| Entidades: | 1 |
+| Tipo de manipulação: | Atualizar - 3 |
+
+| UC: | uc007 - atualizar quantidade do estoque |
+|---|---|
+| Tipo de interação: | Complexa (Interface Gráfica) |
 | Regras de negócio: | 1 |
 | Entidades: | 1 |
 | Tipo de manipulação: | Atualizar - 3 |
