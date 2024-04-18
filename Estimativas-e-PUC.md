@@ -17,7 +17,7 @@ Tabela completa
 |uc005 - confirma recebimento| 1 | 1 | 1 | 3 | 6 | 1 | 6 | 23 | 3,83 |
 |uc006 - atualizar imagem do produto| 3 | 1 | 1 | 3 | 8 | 1 | 8 | 23 | 5,1 |
 |uc007 - atualizar quantidade do estoque| 3 | 1 | 1 | 3 | 8 | 1 | 8 | 23 | 5,1 |
-|Total| 13 | 6 | 11 | 11 | 39 | - | 39 | - | 34,45 |
+|Total| 17 | 8 | 12 | 17 | 54 | - | 54 | - | 34,45 |
 
 Calculando os valores dos PUCs usando o valor do DA=23, não 18 como calculado mais abaixo.
 
