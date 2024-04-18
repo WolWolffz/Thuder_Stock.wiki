@@ -8,7 +8,9 @@ Identificamos as seguintes tarefas individuais na estrutura do sistema
 |Titulo Tarefa|Origem|
 |---|---|
 |Gera Métricas|UC|
-|Atualizar Especificações do Estoque|UC|
+|Atualizar Preços do Produto|UC|
+|Atualizar Imagens do Produto|UC|
+|Atualizar Quantidade do Estoque|UC|
 |Cadastra Produtos|UC|
 |Realiza Pedido|UC|
 |Confirma Recebimento|UC|
