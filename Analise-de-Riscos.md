@@ -1,3 +1,12 @@
+<div style="allign:center;">
+<img src="https://github.com/WolWolffz/Thuder_Stock/blob/main/Banners/banner%20Analise%20Risco.png?raw=true" alt="logo"/>
+</div> <br>
+
+## ⚠️  Analise de Riscos ⚠️ 
+
+Nesta seção, iremos abordar o gerenciamento proativo de riscos, destacando os tipos de riscos identificados, seu impacto potencial, a probabilidade de ocorrência e a importância para o projeto. Além disso, discutiremos os planos de mitigação, ou seja, as ações planejadas para reduzir a probabilidade ou impacto dos riscos, e os planos de contingência, que são medidas preparadas para serem implementadas caso os riscos se concretizem. Essas estratégias são fundamentais para garantir a eficácia e o sucesso do projeto.
+
+
 |Risco|Tipo de Risco|Impacto|Probabilidade|Importância|Plano de Mitigação|Plano de Contingência|
 |---|---|---|---|---|---|---|
 |A equipe é composta por poucos integrantes (2), e isso pode gerar atrasos.|Pessoas|Médio|Média|Baixa|Manter um cronograma bem calculado e distribuido entre os integrantes da equipe||
