@@ -12,6 +12,7 @@
 * ### [Estimativas e PUC](https://github.com/WolWolffz/Thuder_Stock/wiki/Estimativas-e-PUC)
 * ### [Analises e GAP's](https://github.com/WolWolffz/Thuder_Stock/wiki/Analises-e-GAPs)
 * ### [Analise de Riscos](https://github.com/WolWolffz/Thuder_Stock/wiki/Analise-de-Riscos)
+* ### [Kanban e Orçamento](https://github.com/WolWolffz/Thuder_Stock/wiki/Cronograma-Orçamento-e-Quadro-Kanban)
 
 # Modelagem
 * ### [Modelos As-is e To-be](https://github.com/WolWolffz/Thuder_Stock/wiki/modelo-de-processo-As-Is-e-To‐be)
