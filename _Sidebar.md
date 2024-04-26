@@ -10,7 +10,7 @@
 * ### [Atividades de GCS](https://github.com/WolWolffz/Thuder_Stock/wiki/Atividades-de-GCS)
 * ### [Historias de Usuario](https://github.com/WolWolffz/Thuder_Stock/wiki/Historias-de-Usuario)
 * ### [Estimativas e PUC](https://github.com/WolWolffz/Thuder_Stock/wiki/Estimativas-e-PUC)
-* ### [Analises e GAP's](https://github.com/WolWolffz/Thuder_Stock/wiki/Analises-e-GAPs)
+* ### [Serviços e GAP's](https://github.com/WolWolffz/Thuder_Stock/wiki/Analises-e-GAPs)
 * ### [Analise de Riscos](https://github.com/WolWolffz/Thuder_Stock/wiki/Analise-de-Riscos)
 * ### [Kanban e Orçamento](https://github.com/WolWolffz/Thuder_Stock/wiki/Cronograma-Orçamento-e-Quadro-Kanban)
 
