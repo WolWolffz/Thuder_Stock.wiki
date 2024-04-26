@@ -11,7 +11,7 @@ Esses serviços fundamentais garantem que o Thunder Stock atenda aos requisitos 
 |---|
 |Tipo: Tarefa|
 |+ Adicionar produto ao pedido|
-|+ Gerar pedido de Produtos|
+|+ Concluir pedido de Produtos|
 
 |<< Serviço Gerenciar Estoque >>|
 |---|
