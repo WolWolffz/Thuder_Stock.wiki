@@ -59,7 +59,9 @@ Esses serviços fundamentais garantem que o Thunder Stock atenda aos requisitos 
 
 ## 🕳️ Gaps Existentes 🕳️
 
-Os sistemas da ThunderStock não possuem nenhum tipo de GAP de desenvolvimento a ser preenchido. Isso se deve ao fato de todos os serviços utilizados pelo sistema serem feitos in-house do zero, sem utilização de serviços provenientes de terceiros.
+Na análise de GAP, identificamos apenas duas tarefas que podem ser reaproveitadas de outros sistemas, ambas via API das plataformas de origem. Seriam elas:
+
+* Requisitar Produto a Fornecedor - se comunicando ao sistema do fornecedor através de API
 
 ### 🔄Possíveis Reusos: 🔄
 
