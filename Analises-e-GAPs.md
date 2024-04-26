@@ -17,9 +17,14 @@ Esses serviços fundamentais garantem que o Thunder Stock atenda aos requisitos 
 |---|
 |Tipo: Tarefa|
 |+ Editar parâmetros e especificações|
-|+ Registrar Pedido no controle de caixa|
-|+ Gerar métricas de operação|
+|+ Gerar Métricas de Fluxo de Produtos|
 |+ Requisitar Produto a Fornecedor|
+
+|<< Serviço Gerenciar Caixa >>|
+|---|
+|Tipo: Tarefa|
+|+ Registrar Pedido no controle de caixa|
+|+ Gerar Métricas de Fluxo de Caixa|
 
 |<< Serviço Produto>>|
 |---|
