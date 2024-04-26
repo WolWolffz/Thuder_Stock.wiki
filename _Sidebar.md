@@ -17,9 +17,7 @@
 # Modelagem
 * ### [Modelos As-is e To-be](https://github.com/WolWolffz/Thuder_Stock/wiki/modelo-de-processo-As-Is-e-To‐be)
 * ### [Requisitos e Especificações de UC's](https://github.com/WolWolffz/Thuder_Stock/wiki/Requisitos-e-Especificações-de-UC's)
-* ### [Serviços](https://github.com/WolWolffz/Thuder_Stock/wiki/Serviços)
-
-
+* ### [Identificação de Tarefas](https://github.com/WolWolffz/Thuder_Stock/wiki/Serviços)
 
 <div style="allign:center;">
 <img src="https://github.com/WolWolffz/Thuder_Stock/blob/main/Banners/banner%20gif%20footer.gif?raw=true" alt="logo"/>
