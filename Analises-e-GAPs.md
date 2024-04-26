@@ -2,7 +2,7 @@
 <img src="https://github.com/WolWolffz/Thuder_Stock/blob/main/Banners/banner%20AnalisesGAPS.png?raw=true" alt="logo"/>
 </div> <br>
 
-## 🔍 Análise e Identificação de Serviços: 🔍
+## 🔍 Identificação de Serviços: 🔍
 
 Com base nos casos de uso e nos requisitos não-funcionais, podemos identificar os seguintes serviços essenciais oferecidos pelo Thunder Stock.
 Esses serviços fundamentais garantem que o Thunder Stock atenda aos requisitos não-funcionais de ser modular, generalista, escalável e capaz de analisar variabilidades de fluxo para tomada de ações. <br>
