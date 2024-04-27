@@ -13,11 +13,10 @@ Identificamos as seguintes tarefas individuais na estrutura do sistema
 |Atualizar Quantidade do Estoque|UC|
 |Cadastra Produtos|UC|
 |Realiza Pedido|UC|
-|Confirma Recebimento|UC|
+|Notifica Fornecedor|UC|
 |Gerar pedido de um produto|TO_BE Pedido|
 |Gerar Pedido para Fornecedor|TO_BE Pedido|
 |Registra no Controle de Caixa|TO_BE Pedido|
-|Confirmar Recebimento de produto|TO_BE Pedido|
 |Notifica Lojista de Venda|TO_BE Estoque|
 |Gerar Métricas|TO_BE Estoque|
 |Atualizar Parâmetros do Estoque|TO_BE Estoque|
@@ -34,7 +33,7 @@ Separando-as em grupos, descartando as que são iguais ou muito parecidas entre 
 |Atualizar Quantidade do Estoque|UC|
 |Cadastra Produtos| UC|
 |Realiza Pedido|UC |
-|Confirma Recebimento|UC |
+|Notifica Fornecedor|UC |
 |Gera Pedido para Fornecedor|TO_BE Pedido|
 |Registra no Controle de Caixa|TO_BE Pedido |
 |Notifica Lojista de Venda|TO_BE Estoque | 
