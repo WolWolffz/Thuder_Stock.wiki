@@ -61,9 +61,12 @@ Esses serviços fundamentais garantem que o Thunder Stock atenda aos requisitos 
 
 Na análise de GAP, identificamos apenas duas tarefas que podem ser reaproveitadas de outros sistemas, ambas via API das plataformas de origem. Seriam elas:
 
-* Requisitar Produto a Fornecedor - se comunicando ao sistema do fornecedor através de API
+* Requisitar Produto a Fornecedor - se comunicando ao sistema de loja através de API. Essa integração (envio de mensagem) pode ter GAP de Formato e/ou GAP de Protocolo, a depender do sistema utilizado pelo Fornecedor.
+* Adicionar Produto ao Pedido - se comunicando ao sistema do fornecedor através de API. Essa integração (recepção de mensagem) pode ter GAP de Dados e/ou GAP de Lógica;
 
-### 🔄Possíveis Reusos: 🔄
+### 🔄Possíveis Reuso: 🔄
+
+Com relação aos possíveis reuso em nosso sistema, apenas as operações descritas na análise de GAP, "Requisitar produto ao Fornecedor" e "Adicionar produto ao Pedido" já, possivelmente, existem.
 
 Modelo de Documentação: O modelo de texto da wiki do GitHub pode ser reutilizado para criar uma documentação detalhada para o Thunder Stock, incluindo seções como "Instalação", "Guia de Uso" e "Contribuição". <br>
 
