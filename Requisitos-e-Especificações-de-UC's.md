@@ -28,7 +28,7 @@
 
 ### Pedido
 * uc004 - realiza pedido
-* uc005 - confirma recebimento
+* uc005 - notifica fornecedor
 
 ## Especificações de UC's
 
@@ -84,14 +84,14 @@
 | -------------- | ----------- |
 | 1 - Lojista solicita a criação de um novo produto | 2 - Sistema pede as informações necessárias para o cadastro |
 | 3 - Lojista informa os dados solicitados | 4 - sistema Armazena os dados Solicitados |
-|   | 5 -  Sistema notifica o status da atualização  |
+|   | 5 - Sistema notifica o status da atualização  |
 
 ### UC 004 - Realiza Pedido
 | | Caso de Uso |
 | ------------- | ------------- |
 | Identificador | Realiza Pedido |
-| Atores | Cliente |
-| Sumário | Cliente realiza um pedido de um produto |
+| Atores | Lojista |
+| Sumário |Lojista recebe um pedido de um produto |
 | Complexidade | Média |
 | Pré-condição | N/A |
 | Pós-condição | Uma notificação deve ter sido enviada para o lojista e fornecedor |
@@ -100,29 +100,28 @@
 
 | ATOR | SISTEMA |
 | -------------- | ----------- |
-| 1 - Cliente acessa uma interface de compras, realizando um pedido | 2 - O sistema recebe a solicitação do pedido|
+| 1 - Lojista recebe um pedido através de uma plataforma | 2 - O sistema recebe a solicitação do pedido via API |
 |  | 3 - O sistema emite uma notificação para o lojista sobre a realização do pedido e uma notificação para o fornecedor manufaturar os produtos do pedido |
-|  | 4 - O sistema registra no controle de caixa o pagamento do pedido |
+|  | 4 - O sistema registra nos controles de movimentação esse pedido |
 
-### UC 005 - Confirma Recebimento
+### UC 005 - Notifica Fornecedor
 | | Caso de Uso |
 | ------------- | ------------- |
-| Identificador | Confirma Recebebimento |
-| Atores | Cliente, Fornecedor |
-| Sumário | O cliente confirma o recebimento do produto enviado pelo fornecedor |
+| Identificador | UC-005 |
+| Atores | Fornecedor |
+| Sumário | O fornecedor recebe a requisição de um pedido através de API |
 | Complexidade | Média |
-| Pré-condição | O pagamento de um pedido deve ter sido realizado |
+| Pré-condição | Um pedido deve ter sido realizado |
 | Pós-condição | N/A |
 | Ponto de inclusão | N/A |
 | Ponto de extensão | N/A |
 
 | ATOR | SISTEMA |
 | -------------- | ----------- |
-|  | 1 - Sistema envia para o fornecedor o produto que deve ser enviado|
+|  | 1 - Sistema envia para o fornecedor notificação com os produtos do pedido|
 | 2 - O fornecedor manufatura o produto | |
-| 3 - O fornecedor envia para o cliente o produto | |
-| 4 - O cliente confirma o recebimento do pedido ||
-|| 5 - O sistema atualiza o status do pedido e notifica o lojista do recebimento |
+| 3 - O fornecedor envia para lojista produto | |
+| 4 - O lojista envia o produto para o comprador e confirma no sistema | 5 - O sistema atualiza o status e quantidade no estoque |
 
 ### UC 006 - Atualizar Imagens do Produto
 | | Caso de Uso |
