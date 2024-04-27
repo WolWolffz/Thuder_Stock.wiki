@@ -4,7 +4,7 @@
 
 ## 🔍 Identificação de Serviços: 🔍
 
-Com base nos casos de uso e nos requisitos não-funcionais, podemos identificar os seguintes serviços essenciais oferecidos pelo Thunder Stock.
+Com base nos casos de uso e modelo to-be, podemos identificar os seguintes serviços essenciais oferecidos pelo Thunder Stock.
 Esses serviços fundamentais garantem que o Thunder Stock atenda aos requisitos não-funcionais de ser modular, generalista, escalável e capaz de analisar variabilidades de fluxo para tomada de ações. <br>
 
 |<< Serviço Gerar Pedido>>|
