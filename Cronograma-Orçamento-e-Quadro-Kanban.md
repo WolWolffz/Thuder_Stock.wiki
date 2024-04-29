@@ -17,6 +17,14 @@ O Cronograma Orçamento é uma ferramenta essencial para o planejamento e contro
 
 
 <div style="allign:center;">
-<img src="https://github.com/WolWolffz/Thuder_Stock/blob/main/organiza%C3%A7%C3%A3o%20kambam%20e%20tabelas%20da%20sprint/tabelas%20e%20organiza%C3%A7%C3%A3o.png?raw=true" alt="logo"/>
+<img src="https://github.com/WolWolffz/Thuder_Stock/blob/main/organiza%C3%A7%C3%A3o%20kambam%20e%20tabelas%20da%20sprint/ProjectLibre-1.png?raw=true" alt="logo"/>
+</div> <br>
+
+<div style="allign:center;">
+<img src="https://github.com/WolWolffz/Thuder_Stock/blob/main/organiza%C3%A7%C3%A3o%20kambam%20e%20tabelas%20da%20sprint/ProjectLibre-2.png?raw=true" alt="logo"/>
+</div> <br>
+
+<div style="allign:center;">
+<img src="https://github.com/WolWolffz/Thuder_Stock/blob/main/organiza%C3%A7%C3%A3o%20kambam%20e%20tabelas%20da%20sprint/ProjectLibre-3.png?raw=true" alt="logo"/>
 </div> <br>
 
