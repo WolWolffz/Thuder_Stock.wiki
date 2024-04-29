@@ -8,7 +8,7 @@ O Quadro Kanban é uma ferramenta visual de gestão de tarefas que ajuda as equi
 
 
 <div style="allign:center;">
-<img src="https://github.com/WolWolffz/Thuder_Stock/blob/main/organiza%C3%A7%C3%A3o%20kambam%20e%20tabelas%20da%20sprint/kambam%20trello.png?raw=true" alt="logo"/>
+<img src="https://github.com/WolWolffz/Thuder_Stock/blob/main/organiza%C3%A7%C3%A3o%20kambam%20e%20tabelas%20da%20sprint/Trello.png?raw=true" alt="logo"/>
 </div> <br>
 
 ## 💵 Cronograma Orçamento💵
