@@ -1,5 +1,5 @@
 <div style="allign:center;">
-<img src="https://github.com/WolWolffz/Thuder_Stock/blob/main/Banners/bannser%20kambamOrcamento.png?raw=true" alt="logo"/>
+<img src="https://github.com/WolWolffz/Thuder_Stock/blob/main/Banners/banner%20kanban.png?raw=true" alt="logo"/>
 </div> <br>
 
 ## 🗒️ Quadro Kanban 🗒️
