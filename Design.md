@@ -1,3 +1,7 @@
+# Politicas e SLAs
+
+# Mensagem e Interfaces
+
 ### Serviço Tarefa Gerar Pedido
 
 |<< Mensagem >> <br> DadosGerarPedido |
@@ -106,3 +110,5 @@ As strings são referências aos identificadores.
 |<< Interface >> <br> Notificacao |
 |---|
 | + enviarNotificacao <br> -> input notificacao: DadosNotificacao |
+
+# UML
