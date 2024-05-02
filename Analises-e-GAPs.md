@@ -43,7 +43,6 @@ Esses serviços fundamentais garantem que o Thunder Stock atenda aos requisitos 
 |Tipo: Entidade|
 |+ Inserir Fornecedor|
 |+ Obter Fornecedor por identificador|
-|+ Obter Fornecedor por Produtos|
 |+ Obter todos os Fornecedores|
 |+ Editar Fornecedor|
 |+ Excluir Fornecedor|
