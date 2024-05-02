@@ -20,9 +20,8 @@
 |<< Interface >> <br> Fornecedor |
 |---|
 | + inserirFornecedor <br> -> input fornecedor: DadosFornecedor |
-| + buscarFornecedor <br> -> input identificador: String <br> <- output fornecedor: DadosFornecedor|
-| + buscarFornecedor <br> -> input identificador: String <br> <- output fornecedor: DadosFornecedor|
-| + buscarFornecedor <br> -> input identificador: String <br> <- output fornecedor: DadosFornecedor|
+| + buscarFornecedor <br> -> input identificador: String <br> <- output fornecedor: DadosFornecedor |
+| + buscarTodosFornecedores <br> <- output fornecedores: Array<DadosFornecedor> |
 
 ### Serviço Utilitário Notificação
 
