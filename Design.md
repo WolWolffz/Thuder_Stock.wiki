@@ -15,7 +15,7 @@
 |<< Interface >> <br> GerarPedido |
 |---|
 | + adicionarProduto <br> -> input identificadorProduto: String |
-| + concluirPedido <br> <- output pedido: DadosPedido |
+| + concluirPedido <br> <- output pedido: DadosGerarPedido |
 
 ### Serviço Tarefa Gerenciar Estoque
 
