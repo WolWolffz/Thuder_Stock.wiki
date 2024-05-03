@@ -32,7 +32,7 @@ As strings são referências aos identificadores.
 |---|
 | + editarParametros <br> -> input estoque: DadosGerenciarEstoque |
 | + gerarMetricasEstoque <br> <- output metricas: csv |
-| + requisitarProduto <br> -> input identificador: String |
+| + requisitarProdutoFornecedor <br> -> input identificador: String |
 
 ### Serviço Tarefa Gerenciar Caixa
 
