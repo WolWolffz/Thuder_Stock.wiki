@@ -3,6 +3,50 @@
 
 # Politicas e SLAs
 
+no nosso caso, nossos produtos nao possuem muitas mudanças entre os cliente, pois os modulos sao iguais para os clientes, portnto escolhemos o SLA baseado no serviço, por ser centrado nos serviços prestados pela empresa. Podendo, assim, ser aplicado sem alterações a qualquer cliente.
+
+
+Tarefa Gerar Pedido
+
+Politicas e SLA:
+Ser generalista (compátivel com qualquer modelo de loja de vestuário)
+
+
+Gerenciar Estoque
+
+Politicas e SLA:
+Ser capaz de gerar relatórios com base em períodos
+Ser capaz de analisar variabilidades de fluxo para tomada de ações (indicadores)
+Ser escalável e expansível do ponto de vista do cliente utilizador do sistema (lojista)
+
+
+Gerenciar Caixa
+
+ Politicas e SLA:
+Ser capaz de gerar relatórios com base em períodos
+Ser capaz de lidar com múltiplas transaçoes/operações simultaneamente
+Ser capaz de analisar variabilidades de fluxo para tomada de ações (indicadores)
+
+Entidade Produto
+Politicas e SLA:
+Ser escalável e expansível do ponto de vista do cliente utilizador do sistema (lojista)
+Ser generalista (compátivel com qualquer modelo de loja de vestuário)
+
+
+Entidade Fornecedor
+Politicas e SLA:
+Ser modular (apenas funções escolhidas pelo usuários são utilizadas/disponibilizadas)
+
+Entidade Pedido
+Politicas e SLA:
+Ser generalista (compátivel com qualquer modelo de loja de vestuário)
+Ser escalável e expansível do ponto de vista do cliente utilizador do sistema (lojista)
+
+
+Utilitário Notificação
+Politicas e SLA:
+NAUM TEM 
+
 # Mensagem e Interfaces
 
 ### Serviço Tarefa Gerar Pedido
