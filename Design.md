@@ -65,10 +65,9 @@ As strings são referências aos identificadores.
 |---|
 | + inserirProduto <br> -> input produto: DadosProduto |
 | + buscarProduto <br> -> input identificador: String <br> <- output produto: DadosProduto |
-| + buscarProduto <br> -> input especificacao: String <br> <- output produtos: Array\<DadosProduto\> |
 | + buscarTodosProdutos <br> <- output produtos: Array\<DadosProduto\> |
 | + editarProduto <br> -> input produto: DadosProduto |
-| + excluirProduto <br> -> input produto: DadosProduto |
+| + excluirProduto <br> -> input produto: String |
 
 ### Serviço Entidade Fornecedor
 
