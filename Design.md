@@ -1,3 +1,6 @@
+# UML
+![diagrama UML](https://github.com/WolWolffz/Thuder_Stock/blob/main/design/design.drawio.png)
+
 # Politicas e SLAs
 
 # Mensagem e Interfaces
@@ -110,5 +113,3 @@ As strings são referências aos identificadores.
 |<< Interface >> <br> Notificacao |
 |---|
 | + enviarNotificacao <br> -> input notificacao: DadosNotificacao |
-
-# UML
