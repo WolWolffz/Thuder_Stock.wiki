@@ -39,7 +39,7 @@ As strings são referências aos identificadores.
 |<< Mensagem >> <br> DadosGerenciarCaixa |
 |---|
 | - saldoAtual: Float|
-| - movimentações: Array<DadosGerarPedido>|
+| - movimentações: Array\<DadosGerarPedido\>|
 
 |<< Interface >> <br> GerenciarCaixa |
 |---|
@@ -52,7 +52,7 @@ As strings são referências aos identificadores.
 |---|
 | - identificador: String |
 | - nome: String |
-| - imagens: Array<Binário> |
+| - imagens: Array\<Binário\> |
 | - idfornecedor: String |
 | - quantidade: int |
 | - tamanho: String |
@@ -65,8 +65,8 @@ As strings são referências aos identificadores.
 |---|
 | + inserirProduto <br> -> input produto: DadosProduto |
 | + buscarProduto <br> -> input identificador: String <br> <- output produto: DadosProduto |
-| + buscarProduto <br> -> input especificacao: String <br> <- output produtos: Array<DadosProduto> |
-| + buscarTodosProdutos <br> <- output produtos: Array<DadosProduto> |
+| + buscarProduto <br> -> input especificacao: String <br> <- output produtos: Array\<DadosProduto\> |
+| + buscarTodosProdutos <br> <- output produtos: Array\<DadosProduto\> |
 | + editarProduto <br> -> input produto: DadosProduto |
 | + excluirProduto <br> -> input produto: DadosProduto |
 
@@ -85,7 +85,7 @@ As strings são referências aos identificadores.
 |---|
 | + inserirFornecedor <br> -> input fornecedor: DadosFornecedor |
 | + buscarFornecedor <br> -> input identificador: String <br> <- output fornecedor: DadosFornecedor |
-| + buscarTodosFornecedores <br> <- output fornecedores: Array<DadosFornecedor> |
+| + buscarTodosFornecedores <br> <- output fornecedores: Array\<DadosFornecedor\> |
 | + editarFornecedor <br> -> input fornecedor: DadosFornecedor |
 | + excluirFornecedor <br> -> input identificador: String |
 
@@ -94,7 +94,7 @@ As strings são referências aos identificadores.
 |<< Mensagem >> <br> DadosPedido |
 |---|
 | - identificador: String |
-| - produtos: Array<String> |
+| - produtos: Array\<String\> |
 | - valor: Float |
 | - data: dateTime |
 
