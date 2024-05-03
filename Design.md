@@ -21,10 +21,10 @@
 
 |<< Mensagem >> <br> DadosGerenciarEstoque |
 |---|
-| - tiposDeProdutos: Array<String> |
-| - produtos: Array<String> |
-| - movimentações: Array<String> |
-| - fornecedores: Array<String> |
+| - tiposDeProdutos: Array\<String\> |
+| - produtos: Array\<String\> |
+| - movimentações: Array\<String\> |
+| - fornecedores: Array\<String\> |
 
 As strings são referências aos identificadores.
 
