@@ -59,7 +59,7 @@ Esses serviços fundamentais garantem que o Thunder Stock atenda aos requisitos 
 |+ Enviar Notificação para destinatário|
 
 <div style="allign:center;">
-<img src="https://github.com/WolWolffz/Thuder_Stock/blob/main/Servicos/distribuicao%20de%20servicos.png?raw=true" alt="logo"/>
+<img src="https://github.com/WolWolffz/Thuder_Stock/blob/main/servicos/distServ.png?raw=true" alt="logo"/>
 </div> <br>
 
 ## 🕳️ Gaps Existentes 🕳️
