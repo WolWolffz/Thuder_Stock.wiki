@@ -1,6 +1,3 @@
-# UML
-![diagrama UML](https://github.com/WolWolffz/Thuder_Stock/blob/main/design/design.drawio.png)
-
 # Politicas e SLAs
 
 no nosso caso, nossos produtos nao possuem muitas mudanças entre os cliente, pois os modulos sao iguais para os clientes, portnto escolhemos o SLA baseado no serviço, por ser centrado nos serviços prestados pela empresa. Podendo, assim, ser aplicado sem alterações a qualquer cliente.
@@ -50,6 +47,8 @@ NAUM TEM
 # Mensagem e Interfaces
 
 ### Serviço Tarefa Gerar Pedido
+
+![diagrama UML Gerar Pedido](https://github.com/WolWolffz/Thuder_Stock/blob/main/design/UMLGerarPedido.drawio.png)
 
 |<< Mensagem >> <br> DadosGerarPedido |
 |---|
@@ -132,6 +131,8 @@ As strings são referências aos identificadores.
 | + excluirFornecedor <br> -> input identificador: String |
 
 ### Serviço Entidade Pedido
+
+![diagrama UML Pedido](https://github.com/WolWolffz/Thuder_Stock/blob/main/design/UMLPedido.drawio.png)
 
 |<< Mensagem >> <br> DadosPedido |
 |---|
