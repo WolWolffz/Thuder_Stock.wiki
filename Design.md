@@ -85,7 +85,7 @@ As strings são referências aos identificadores.
 |<< Mensagem >> <br> DadosGerenciarCaixa |
 |---|
 | - saldoAtual: Float|
-| - movimentações: Array\<DadosGerarPedido\>|
+| - movimentações: Array\<DadosPedido\>|
 
 |<< Interface >> <br> GerenciarCaixa |
 |---|
