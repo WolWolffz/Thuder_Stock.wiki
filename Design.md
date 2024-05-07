@@ -42,7 +42,7 @@ Ser escalável e expansível do ponto de vista do cliente utilizador do sistema 
 
 Utilitário Notificação
 Politicas e SLA:
-NAUM TEM 
+Não Possui
 
 # Mensagem e Interfaces
 
