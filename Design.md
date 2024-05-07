@@ -61,6 +61,8 @@ Não Possui
 
 ### Serviço Tarefa Gerenciar Estoque
 
+![diagrama UML Gerenciar Estoque](https://github.com/WolWolffz/Thuder_Stock/blob/main/design/UMLGerenciarEstoque.drawio.png)
+
 |<< Mensagem >> <br> DadosGerenciarEstoque |
 |---|
 | - tiposDeProdutos: Array\<String\> |
@@ -78,6 +80,8 @@ As strings são referências aos identificadores.
 
 ### Serviço Tarefa Gerenciar Caixa
 
+![diagrama UML Gerenciar Caixa](https://github.com/WolWolffz/Thuder_Stock/blob/main/design/UMLGerenciarCaixa.drawio.png)
+
 |<< Mensagem >> <br> DadosGerenciarCaixa |
 |---|
 | - saldoAtual: Float|
@@ -89,6 +93,8 @@ As strings são referências aos identificadores.
 | + gerarMetricasCaixa <br> <- output metricas: csv |
 
 ### Serviço Entidade Produto
+
+![diagrama UML Produto](https://github.com/WolWolffz/Thuder_Stock/blob/main/design/UMLProduto.drawio.png)
 
 |<< Mensagem >> <br> DadosProduto |
 |---|
@@ -112,6 +118,8 @@ As strings são referências aos identificadores.
 | + excluirProduto <br> -> input produto: String |
 
 ### Serviço Entidade Fornecedor
+
+![diagrama UML Fornecedor](https://github.com/WolWolffz/Thuder_Stock/blob/main/design/UMLFornecedor.drawio.png)
 
 |<< Mensagem >> <br> DadosFornecedor |
 |---|
@@ -147,6 +155,8 @@ As strings são referências aos identificadores.
 | + buscarPedido <br> -> input pedidoid: String <br> <- output pedido: DadosPedido |
 
 ### Serviço Utilitário Notificação
+
+![diagrama UML GNotificação](https://github.com/WolWolffz/Thuder_Stock/blob/main/design/UMLNotificação.drawio.png)
 
 |<< Mensagem >> <br> DadosNotificacao |
 |---|
