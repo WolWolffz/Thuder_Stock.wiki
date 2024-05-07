@@ -53,7 +53,7 @@ NAUM TEM
 
 |<< Mensagem >> <br> DadosGerarPedido |
 |---|
-| - produtos: Array<String> |
+| - produtos: Array\<String\> |
 | - pedido: DadosPedido |
 
 |<< Interface >> <br> GerarPedido |
