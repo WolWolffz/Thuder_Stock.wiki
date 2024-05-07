@@ -144,7 +144,7 @@ As strings são referências aos identificadores.
 |<< Interface >> <br> Pedido |
 |---|
 | + inserirPredido <br> -> input pedido: DadosPedido |
-| + buscarPedido <br> <- output pedido: DadosPedido |
+| + buscarPedido <br> -> input pedidoid: String <br> <- output pedido: DadosPedido |
 
 ### Serviço Utilitário Notificação
 
