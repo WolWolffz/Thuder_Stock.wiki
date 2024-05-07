@@ -47,6 +47,12 @@ Esses serviços fundamentais garantem que o Thunder Stock atenda aos requisitos 
 |+ Editar Fornecedor|
 |+ Excluir Fornecedor|
 
+|<< Serviço Pedido >>|
+|---|
+|Tipo: Entidade|
+| + inserirPredido |
+| + buscarPedido |
+
 |<< Serviço Notificação >>|
 |---|
 |Tipo: Utilitário|
