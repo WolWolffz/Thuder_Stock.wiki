@@ -156,7 +156,7 @@ As strings são referências aos identificadores.
 
 ### Serviço Utilitário Notificação
 
-![diagrama UML GNotificação](https://github.com/WolWolffz/Thuder_Stock/blob/main/design/UMLNotificação.drawio.png)
+![diagrama UML GNotificação](https://github.com/WolWolffz/Thuder_Stock/blob/main/design/UMLNotificacao.drawio.png)
 
 |<< Mensagem >> <br> DadosNotificacao |
 |---|
