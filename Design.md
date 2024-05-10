@@ -1,3 +1,8 @@
+
+<div style="allign:center;">
+<img src="https://github.com/WolWolffz/Thuder_Stock/blob/main/Banners/banner%20PoliticaSLA.png?raw=true" alt="logo"/>
+</div> <br>
+
 # Politicas e SLAs
 
 no nosso caso, nossos produtos nao possuem muitas mudanças entre os cliente, pois os modulos sao iguais para os clientes, portnto escolhemos o SLA baseado no serviço, por ser centrado nos serviços prestados pela empresa. Podendo, assim, ser aplicado sem alterações a qualquer cliente.
