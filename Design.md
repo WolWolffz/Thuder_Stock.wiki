@@ -8,7 +8,7 @@
 no nosso caso, nossos produtos nao possuem muitas mudanças entre os cliente, pois os modulos sao iguais para os clientes, portnto escolhemos o SLA baseado no serviço, por ser centrado nos serviços prestados pela empresa. Podendo, assim, ser aplicado sem alterações a qualquer cliente.
 
 
-Tarefa Gerar Pedido
+Serviço Gerar Pedido
 
 Politicas e SLA:
 Ser generalista (compátivel com qualquer modelo de loja de vestuário)
