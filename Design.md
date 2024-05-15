@@ -9,45 +9,65 @@ no nosso caso, nossos produtos nao possuem muitas mudanças entre os cliente, po
 
 
 Serviço Gerar Pedido
-
 Politicas e SLA:
-Ser generalista (compátivel com qualquer modelo de loja de vestuário)
+
+
+Segurança : media, com regras de negocio para o pedido seja gerado corretamente
+Performance: alta e rápida para as atualizações e leitura.
+Disponibilidade : baixa, pois não necessitamos um pedido ser gerado sempre
+Interoperabilidade: media, com input que consiga enviar os dados e comunicar-se com o software
 
 
 Gerenciar Estoque
-
 Politicas e SLA:
-Ser capaz de gerar relatórios com base em períodos
-Ser capaz de analisar variabilidades de fluxo para tomada de ações (indicadores)
-Ser escalável e expansível do ponto de vista do cliente utilizador do sistema (lojista)
+
+Segurança : media, com a utilização de chaves de acesso e firewalls das maquinas locais
+Performance: alta e rápida para as atualizações e leitura.
+Disponibilidade : Alta para o sistema sendo ela o coração do produto
+Interoperabilidade: Alta pois deve ser capaz de ser dinâmica
 
 
 Gerenciar Caixa
+Politicas e SLA:
 
- Politicas e SLA:
-Ser capaz de gerar relatórios com base em períodos
-Ser capaz de lidar com múltiplas transaçoes/operações simultaneamente
-Ser capaz de analisar variabilidades de fluxo para tomada de ações (indicadores)
+Segurança : media, com a utilização de chaves de acesso e firewalls das maquinas locais
+Performance: alta e rápida para as atualizações e leitura.
+Disponibilidade : Alta para o sistema sendo ela o coração do produto
+Interoperabilidade: Alta pois deve ser capaz de ser dinâmica
 
 Entidade Produto
 Politicas e SLA:
-Ser escalável e expansível do ponto de vista do cliente utilizador do sistema (lojista)
-Ser generalista (compátivel com qualquer modelo de loja de vestuário)
+
+Segurança : baixa para leitura, media para escrita, o produto deve ser publico para todo o tipo de integração e leitura, porem a escrita só pode ser realizada sobre o IP da maquina do cliente.
+Performance: alta e rápida para as atualizações e leitura.
+Disponibilidade : media a depender do produto, produtos mais acessados devem manter uma disponibilidade mais alta para múltiplos acessos
+Interoperabilidade: Alta pois deve ser capaz de ser dinâmica a receber atualizações ou integrações a sistemas e API's diferentes.
 
 
 Entidade Fornecedor
 Politicas e SLA:
-Ser modular (apenas funções escolhidas pelo usuários são utilizadas/disponibilizadas)
+
+Segurança : baixa, pois será utilizada apenas para a comunicação de mais matéria prima de estoque
+Performance: media, pois as mensagens são mandadas sobre um caso de estoque limite
+Disponibilidade : baixa, pois não necessita ser utilizada a todo momento
+Interoperabilidade: Alta pois deve ser capaz de ser dinâmica para se integrar ao sistema
 
 Entidade Pedido
 Politicas e SLA:
-Ser generalista (compátivel com qualquer modelo de loja de vestuário)
-Ser escalável e expansível do ponto de vista do cliente utilizador do sistema (lojista)
+
+Segurança : baixa, pois são dados públicos para o software
+Performance: alta e rápida para as atualizações e leitura.
+Disponibilidade : Alta  e media, a depender do numero de requisições
+Interoperabilidade: Alta pois deve ser capaz de ser dinâmica para a integração dos módulos e API's
 
 
 Utilitário Notificação
 Politicas e SLA:
-Não Possui
+
+Segurança : baixa, pois são dados públicos para o software
+Performance: alta e media, a depender do numero de notificações a ser enviadas
+Disponibilidade : Alta  e media, a depender do numero de requisições
+Interoperabilidade: baixa, desde que consiga se comunicar e realizar o envio .
 
 # Mensagem e Interfaces
 
