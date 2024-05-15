@@ -5,69 +5,69 @@
 
 # Politicas e SLAs
 
-no nosso caso, nossos produtos nao possuem muitas mudanças entre os cliente, pois os modulos sao iguais para os clientes, portnto escolhemos o SLA baseado no serviço, por ser centrado nos serviços prestados pela empresa. Podendo, assim, ser aplicado sem alterações a qualquer cliente.
+no nosso caso, nossos produtos não possuem muitas mudanças entre os cliente, pois os modulos sao iguais para os clientes, portanto escolhemos o SLA baseado no serviço, por ser centrado nos serviços prestados pela empresa. Podendo, assim, ser aplicado sem alterações a qualquer cliente.
 
 
-Serviço Gerar Pedido
-Politicas e SLA:
+# Serviço Gerar Pedido
+Politicas e SLA: <br>
 
 
-Segurança : media, com regras de negocio para o pedido seja gerado corretamente
-Performance: alta e rápida para as atualizações e leitura.
-Disponibilidade : baixa, pois não necessitamos um pedido ser gerado sempre
-Interoperabilidade: media, com input que consiga enviar os dados e comunicar-se com o software
+Segurança : media, com regras de negocio para o pedido seja gerado corretamente <br>
+Performance: alta e rápida para as atualizações e leitura. <br>
+Disponibilidade : baixa, pois não necessitamos um pedido ser gerado sempre <br>
+Interoperabilidade: media, com input que consiga enviar os dados e comunicar-se com o software <br>
 
 
-Gerenciar Estoque
-Politicas e SLA:
+# Gerenciar Estoque
+Politicas e SLA: <br>
 
-Segurança : media, com a utilização de chaves de acesso e firewalls das maquinas locais
-Performance: alta e rápida para as atualizações e leitura.
-Disponibilidade : Alta para o sistema sendo ela o coração do produto
-Interoperabilidade: Alta pois deve ser capaz de ser dinâmica
-
-
-Gerenciar Caixa
-Politicas e SLA:
-
-Segurança : media, com a utilização de chaves de acesso e firewalls das maquinas locais
-Performance: alta e rápida para as atualizações e leitura.
-Disponibilidade : Alta para o sistema sendo ela o coração do produto
-Interoperabilidade: Alta pois deve ser capaz de ser dinâmica
-
-Entidade Produto
-Politicas e SLA:
-
-Segurança : baixa para leitura, media para escrita, o produto deve ser publico para todo o tipo de integração e leitura, porem a escrita só pode ser realizada sobre o IP da maquina do cliente.
-Performance: alta e rápida para as atualizações e leitura.
-Disponibilidade : media a depender do produto, produtos mais acessados devem manter uma disponibilidade mais alta para múltiplos acessos
-Interoperabilidade: Alta pois deve ser capaz de ser dinâmica a receber atualizações ou integrações a sistemas e API's diferentes.
+Segurança : media, com a utilização de chaves de acesso e firewalls das maquinas locais <br>
+Performance: alta e rápida para as atualizações e leitura. <br>
+Disponibilidade : Alta para o sistema sendo ela o coração do produto <br>
+Interoperabilidade: Alta pois deve ser capaz de ser dinâmica <br>
 
 
-Entidade Fornecedor
-Politicas e SLA:
+# Gerenciar Caixa
+Politicas e SLA: <br>
 
-Segurança : baixa, pois será utilizada apenas para a comunicação de mais matéria prima de estoque
-Performance: media, pois as mensagens são mandadas sobre um caso de estoque limite
-Disponibilidade : baixa, pois não necessita ser utilizada a todo momento
-Interoperabilidade: Alta pois deve ser capaz de ser dinâmica para se integrar ao sistema
+Segurança : media, com a utilização de chaves de acesso e firewalls das maquinas locais <br>
+Performance: alta e rápida para as atualizações e leitura. <br>
+Disponibilidade : Alta para o sistema sendo ela o coração do produto <br>
+Interoperabilidade: Alta pois deve ser capaz de ser dinâmica <br>
 
-Entidade Pedido
-Politicas e SLA:
+# Entidade Produto
+Politicas e SLA: <br>
 
-Segurança : baixa, pois são dados públicos para o software
-Performance: alta e rápida para as atualizações e leitura.
-Disponibilidade : Alta  e media, a depender do numero de requisições
-Interoperabilidade: Alta pois deve ser capaz de ser dinâmica para a integração dos módulos e API's
+Segurança : baixa para leitura, media para escrita, o produto deve ser publico para todo o tipo de integração e leitura, porem a escrita só pode ser realizada sobre o IP da maquina do cliente. <br>
+Performance: alta e rápida para as atualizações e leitura. <br>
+Disponibilidade : media a depender do produto, produtos mais acessados devem manter uma disponibilidade mais alta para múltiplos acessos <br>
+Interoperabilidade: Alta pois deve ser capaz de ser dinâmica a receber atualizações ou integrações a sistemas e API's diferentes. <br>
 
 
-Utilitário Notificação
-Politicas e SLA:
+# Entidade Fornecedor
+Politicas e SLA: <br>
 
-Segurança : baixa, pois são dados públicos para o software
-Performance: alta e media, a depender do numero de notificações a ser enviadas
-Disponibilidade : Alta  e media, a depender do numero de requisições
-Interoperabilidade: baixa, desde que consiga se comunicar e realizar o envio .
+Segurança : baixa, pois será utilizada apenas para a comunicação de mais matéria prima de estoque <br>
+Performance: media, pois as mensagens são mandadas sobre um caso de estoque limite <br>
+Disponibilidade : baixa, pois não necessita ser utilizada a todo momento <br>
+Interoperabilidade: Alta pois deve ser capaz de ser dinâmica para se integrar ao sistema <br>
+
+# Entidade Pedido
+Politicas e SLA: <br>
+
+Segurança : baixa, pois são dados públicos para o software <br>
+Performance: alta e rápida para as atualizações e leitura. <br>
+Disponibilidade : Alta  e media, a depender do numero de requisições <br>
+Interoperabilidade: Alta pois deve ser capaz de ser dinâmica para a integração dos módulos e API's <br>
+
+
+# Utilitário Notificação
+Politicas e SLA: <br>
+
+Segurança : baixa, pois são dados públicos para o software <br>
+Performance: alta e media, a depender do numero de notificações a ser enviadas <br>
+Disponibilidade : Alta  e media, a depender do numero de requisições <br>
+Interoperabilidade: baixa, desde que consiga se comunicar e realizar o envio . <br>
 
 # Mensagem e Interfaces
 
