@@ -53,8 +53,6 @@ Não Possui
 
 ### Serviço Tarefa Gerar Pedido
 
-![diagrama UML Gerar Pedido](https://github.com/WolWolffz/Thuder_Stock/blob/main/design/UMLGerarPedido.drawio.png)
-
 |<< Mensagem >> <br> DadosGerarPedido |
 |---|
 | - produtos: Array\<String\> |
@@ -64,9 +62,9 @@ Não Possui
 | + adicionarProduto <br> -> input identificadorProduto: String |
 | + concluirPedido <br> <- output pedido: DadosGerarPedido |
 
-### Serviço Tarefa Gerenciar Estoque
+![diagrama UML Gerar Pedido](https://github.com/WolWolffz/Thuder_Stock/blob/main/design/UMLGerarPedido.drawio.png)
 
-![diagrama UML Gerenciar Estoque](https://github.com/WolWolffz/Thuder_Stock/blob/main/design/UMLGerenciarEstoque.drawio.png)
+### Serviço Tarefa Gerenciar Estoque
 
 |<< Mensagem >> <br> DadosGerenciarEstoque |
 |---|
@@ -83,9 +81,9 @@ As strings são referências aos identificadores.
 | + gerarMetricasEstoque <br> <- output metricas: csv |
 | + requisitarProdutoFornecedor <br> -> input identificador: String |
 
-### Serviço Tarefa Gerenciar Caixa
+![diagrama UML Gerenciar Estoque](https://github.com/WolWolffz/Thuder_Stock/blob/main/design/UMLGerenciarEstoque.drawio.png)
 
-![diagrama UML Gerenciar Caixa](https://github.com/WolWolffz/Thuder_Stock/blob/main/design/UMLGerenciarCaixa.drawio.png)
+### Serviço Tarefa Gerenciar Caixa
 
 |<< Mensagem >> <br> DadosGerenciarCaixa |
 |---|
@@ -97,9 +95,9 @@ As strings são referências aos identificadores.
 | + registrarPedido <br> -> input pedido: DadosPedido |
 | + gerarMetricasCaixa <br> <- output metricas: csv |
 
-### Serviço Entidade Produto
+![diagrama UML Gerenciar Caixa](https://github.com/WolWolffz/Thuder_Stock/blob/main/design/UMLGerenciarCaixa.drawio.png)
 
-![diagrama UML Produto](https://github.com/WolWolffz/Thuder_Stock/blob/main/design/UMLProduto.drawio.png)
+### Serviço Entidade Produto
 
 |<< Mensagem >> <br> DadosProduto |
 |---|
@@ -122,9 +120,9 @@ As strings são referências aos identificadores.
 | + editarProduto <br> -> input produto: DadosProduto |
 | + excluirProduto <br> -> input produto: String |
 
-### Serviço Entidade Fornecedor
+![diagrama UML Produto](https://github.com/WolWolffz/Thuder_Stock/blob/main/design/UMLProduto.drawio.png)
 
-![diagrama UML Fornecedor](https://github.com/WolWolffz/Thuder_Stock/blob/main/design/UMLFornecedor.drawio.png)
+### Serviço Entidade Fornecedor
 
 |<< Mensagem >> <br> DadosFornecedor |
 |---|
@@ -143,9 +141,9 @@ As strings são referências aos identificadores.
 | + editarFornecedor <br> -> input fornecedor: DadosFornecedor |
 | + excluirFornecedor <br> -> input identificador: String |
 
-### Serviço Entidade Pedido
+![diagrama UML Fornecedor](https://github.com/WolWolffz/Thuder_Stock/blob/main/design/UMLFornecedor.drawio.png)
 
-![diagrama UML Pedido](https://github.com/WolWolffz/Thuder_Stock/blob/main/design/UMLPedido.drawio.png)
+### Serviço Entidade Pedido
 
 |<< Mensagem >> <br> DadosPedido |
 |---|
@@ -159,9 +157,9 @@ As strings são referências aos identificadores.
 | + inserirPredido <br> -> input pedido: DadosPedido |
 | + buscarPedido <br> -> input pedidoid: String <br> <- output pedido: DadosPedido |
 
-### Serviço Utilitário Notificação
+![diagrama UML Pedido](https://github.com/WolWolffz/Thuder_Stock/blob/main/design/UMLPedido.drawio.png)
 
-![diagrama UML GNotificação](https://github.com/WolWolffz/Thuder_Stock/blob/main/design/UMLNotificacao.drawio.png)
+### Serviço Utilitário Notificação
 
 |<< Mensagem >> <br> DadosNotificacao |
 |---|
@@ -171,3 +169,5 @@ As strings são referências aos identificadores.
 |<< Interface >> <br> Notificacao |
 |---|
 | + enviarNotificacao <br> -> input notificacao: DadosNotificacao |
+
+![diagrama UML GNotificação](https://github.com/WolWolffz/Thuder_Stock/blob/main/design/UMLNotificacao.drawio.png)
