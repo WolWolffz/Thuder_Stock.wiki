@@ -25,6 +25,6 @@
 ## Métricas de Negócio
 
 * MN1 - Volume de requisições e tempos de resposta mantendo-se em números positivos estáveis (threshold minimo de requisições/latência para considerarmos como "normal")
-* MN2 - Requisições de todos os serviços (todos os serviços estão sendo utilizados/não há serviços abandonados)
-* MN3 - Utilizadores do serviço de longa data (não-desistência)
-* MN4 - Baixo número de tickets de suporte gerados por mês.
+* MN2 - Taxa de Adquirimento dos Módulos: Requisições de todos os serviços (todos os serviços estão sendo utilizados/não há serviços abandonados)
+* MN3 - Taxa de Fidelização: Utilizadores do serviço de longa data (não-desistência)
+* MN4 - Taxas de Satisfação: Baixo número de tickets de suporte gerados por mês.
