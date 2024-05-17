@@ -1,4 +1,4 @@
-#Serviço: Gerenciar Estoque
+# Serviço: Gerenciar Estoque
 
 ## Métricas de Monitoramento: 
 * M1 - Tempo de Atualização entre Estoque e BD; 
