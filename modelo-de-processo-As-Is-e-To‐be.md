@@ -96,12 +96,6 @@ Assim como nos outros 2, a parte do sistema auxilia na troca de mensagens entre 
 | Dados de Saída | Produtos dentro do pedido |
 | Detalhamento | Cliente compra, através de uma plataforma, os produtos da loja registrados no estoque |
 
-| Nome da Tarefa | Confirmar Recebimento do Produto |
-|----|----|
-| Dados de Entrada | |
-| Dados de Saída | Notificação de recebimento |
-| Detalhamento | Cliente confirma o recebimento do produto enviado pela fornecedora |
-
 | Nome da Tarefa | Gerar Pedido de Produtos |
 |----|----|
 | Dados de Entrada | Pedido realizado pelo cliente (produtos) |
