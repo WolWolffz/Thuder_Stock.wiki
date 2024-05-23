@@ -83,7 +83,7 @@ nesse modelo to-be o gerenciador de arquivos vai facilitar a conversa entre o cl
 <br>
 
 <div style="text-align:center;">
-<img src="https://github.com/WolWolffz/Thuder_Stock/blob/main/Modelos%20de%20Processos%20As-Is%20e%20To-Be/ModeloToBe-pedido.png?raw=true" alt="logo"/>
+<img src="https://github.com/WolWolffz/Thuder_Stock/blob/main/Modelos%20de%20Processos%20As-Is%20e%20To-Be/ModeloToBe-pedido.drawio.png?raw=true" alt="logo"/>
 </div> <br>
 
 Assim como nos outros 2, a parte do sistema auxilia na troca de mensagens entre as partes, geração de ordem, emissão de nota fiscal passando por todas as fases 
