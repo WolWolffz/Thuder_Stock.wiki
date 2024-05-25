@@ -18,13 +18,13 @@
 
 ## Ações Corretivas
 
-* M1.AC - Verificar a integridade da execução dos serviços e do BD para determinar escopo da resolução. Se for do escopo do sistema, criar outras instâncias de execução dos serviços e realizar reavaliação da infra do sistema.Se não, alertar lojistas afetados sobre possível problemas em suas infras locais.
+* M1.AC - Verificar a integridade da execução dos serviços e do BD para determinar escopo da resolução. Se for do escopo do sistema, criar outras instâncias de execução dos serviços e realizar reavaliação da infra do sistema. Se não, alertar lojistas afetados sobre possível problemas em suas infras locais.
 * M2.AC - Instanciar novas threads de execução para os serviços do sistema e banco de dados e redirecionar o trafego de maneira particionada, a fim de manter o serviço disponível.
 * M3.AC - Criar temporariamente outra instância do banco de dados no ambiente de hospedagem, a fim de lidar com o excesso de chamadas.
 
 ## Métricas de Negócio
 
-* MN1 - Volume de requisições e tempos de resposta mantendo-se em números positivos estáveis (threshold minimo de requisições/latência para considerarmos como "normal")
-* MN2 - Taxa de Adquirimento dos Módulos: Requisições de todos os serviços (todos os serviços estão sendo utilizados/não há serviços abandonados)
-* MN3 - Taxa de Fidelização: Utilizadores do serviço de longa data (não-desistência)
-* MN4 - Taxas de Satisfação: Baixo número de tickets de suporte gerados por mês.
+* MN1 - Velocidade na Operação, cortando caminhos manuais como por exemplo requisitar manufatura ao  fornecedor. 
+* MN2 - Diminuição de investimento para a compra do produto, selecionando apenas módulos que irá de fato utilizar na operação.
+* MN3 - Facilidade de analise dos produtos para o aumento da compra de estoque de emergências apenas com as peças necessárias 
+* MN4 - Sugestão de impulsionamentos de produtos mais vendidos, sendo analisado pelas métricas, tendo uma operação mais assertivas.
